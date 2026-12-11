@@ -422,10 +422,21 @@ button {
   box-shadow: var(--shadow-hover);
 }
 
-.pastel-blue { background-color: #deecff; }
-.pastel-green { background-color: #dcf3e4; }
-.pastel-yellow { background-color: #fef1c7; }
-.pastel-pink { background-color: #f6dcee; }
+.pastel-blue {
+  background-color: #deecff;
+}
+
+.pastel-green {
+  background-color: #dcf3e4;
+}
+
+.pastel-yellow {
+  background-color: #fef1c7;
+}
+
+.pastel-pink {
+  background-color: #f6dcee;
+}
 
 .info-icon {
   width: 34px;
@@ -439,11 +450,25 @@ button {
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
 }
 
-.icon-blue { color: #2563eb; }
-.icon-green { color: #16a34a; }
-.icon-amber { color: #d97706; }
-.icon-pink { color: #db2777; }
-.icon-purple { color: #7054d8; }
+.icon-blue {
+  color: #2563eb;
+}
+
+.icon-green {
+  color: #16a34a;
+}
+
+.icon-amber {
+  color: #d97706;
+}
+
+.icon-pink {
+  color: #db2777;
+}
+
+.icon-purple {
+  color: #7054d8;
+}
 
 .info-eyebrow {
   font-size: 11px;
@@ -522,9 +547,20 @@ button {
   border-radius: 999px;
 }
 
-.pill-purple { background-color: #f3e8ff; color: #7054d8; }
-.pill-blue { background-color: #e0f2fe; color: #0284c7; }
-.pill-green { background-color: #dcfce7; color: #16a34a; }
+.pill-purple {
+  background-color: #f3e8ff;
+  color: #7054d8;
+}
+
+.pill-blue {
+  background-color: #e0f2fe;
+  color: #0284c7;
+}
+
+.pill-green {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
 
 .guide-section {
   padding: 32px 0 56px;
@@ -631,6 +667,7 @@ button {
 .app-footer {
   border-top: 1px solid #f0eef5;
   padding: 24px 0;
+  background-color: #f5f5f5;
 }
 
 .footer-inner {
@@ -667,6 +704,7 @@ button {
 }
 
 @media (max-width: 1024px) {
+
   .info-grid-4,
   .guide-grid-4 {
     grid-template-columns: repeat(2, 1fr);

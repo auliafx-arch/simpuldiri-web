@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Soal Tes Minat &amp; Bakat — Simpul Diri ID</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="../css/soal-tes.css" />
   <link rel="stylesheet" href="../css/components.css" />
 </head>
+
 <body>
 
   <header class="app-header">
@@ -40,7 +40,8 @@
             <span class="user-avatar" id="userAvatarInitials">AP</span>
             <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
             <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </button>
 
@@ -55,7 +56,8 @@
           </div>
         </div>
 
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi"
+          aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -80,7 +82,8 @@
             <span class="module-icon-box" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                 <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.9" />
-                <path d="M12 3v2m0 14v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                <path d="M12 3v2m0 14v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M3 12h2m14 0h2" stroke="currentColor"
+                  stroke-width="1.9" stroke-linecap="round" />
               </svg>
             </span>
             <div>
@@ -100,7 +103,8 @@
             <button type="button" class="btn-save-exit" id="saveExitBtn">
               <span>Simpan &amp; Keluar</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor"
+                  stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </button>
           </div>
@@ -122,7 +126,8 @@
           </span>
         </div>
 
-        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+          id="progressTrack">
           <div class="progress-fill" id="progressFill" style="width: 0%"></div>
         </div>
       </section>
@@ -165,8 +170,10 @@
           </div>
 
           <div class="legend-row">
-            <span class="legend-item"><i class="dot dot-answered"></i> Terjawab (<span id="answeredCount">0</span>)</span>
-            <span class="legend-item"><i class="dot dot-empty"></i> Belum Diisi (<span id="unansweredCount">10</span>)</span>
+            <span class="legend-item"><i class="dot dot-answered"></i> Terjawab (<span
+                id="answeredCount">0</span>)</span>
+            <span class="legend-item"><i class="dot dot-empty"></i> Belum Diisi (<span
+                id="unansweredCount">10</span>)</span>
             <span class="legend-item"><i class="dot dot-active"></i> Aktif</span>
           </div>
         </div>
@@ -179,7 +186,8 @@
           <span class="question-eyebrow" id="questionEyebrow">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
-              <path d="M9.5 9.5a2.5 2.5 0 1 1 3.7 2.2c-.8.45-1.2 1-1.2 1.8m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M9.5 9.5a2.5 2.5 0 1 1 3.7 2.2c-.8.45-1.2 1-1.2 1.8m0 3h.01" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" />
             </svg>
             <span>PERTANYAAN INTI #01</span>
           </span>
@@ -197,7 +205,8 @@
           <button type="button" class="btn-next" id="nextQuestionBtn">
             <span id="nextBtnLabel">Lanjut ke Soal 2</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </button>
         </div>
@@ -206,7 +215,8 @@
       <section class="tips-card" id="tipsCard">
         <span class="tips-icon" aria-hidden="true">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5 1 1.2 1.1 2h5.4c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5 1 1.2 1.1 2h5.4c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </span>
         <div>
@@ -227,11 +237,13 @@
             </svg>
           </span>
           <h4>Tes Belum Diisi</h4>
-          <p>Kamu belum menjawab pertanyaan asesmen apa pun. Silakan isi pertanyaan terlebih dahulu agar kami dapat memetakan kecenderungan minat dan rekomendasi jurusan serta kariermu.</p>
+          <p>Kamu belum menjawab pertanyaan asesmen apa pun. Silakan isi pertanyaan terlebih dahulu agar kami dapat
+            memetakan kecenderungan minat dan rekomendasi jurusan serta kariermu.</p>
           <button type="button" class="sd-btn-cta" id="emptyResumeTestBtn">
             <span>Mulai Isi Tes</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </button>
         </div>
@@ -270,12 +282,16 @@
           <div class="result-mentor-box">
             <h3>Jadwal Sesi Mentor 1-on-1</h3>
             <p class="result-mentor-desc">
-              Pilih topik diskusi bersama praktisi industri untuk membahas hasil tes minat bakat, pemilihan jurusan kuliah, atau persiapan karier.
+              Pilih topik diskusi bersama praktisi industri untuk membahas hasil tes minat bakat, pemilihan jurusan
+              kuliah, atau persiapan karier.
             </p>
             <strong class="result-mentor-sub">Slot Tersedia Minggu Ini:</strong>
             <div class="result-mentor-links">
-              <div>Link Jadwal Konsultasi: <span style="color: #7C3AED; font-weight: 600;">docs.google.com/spreadsheets/jadwal-konsultasi-simpuldiri</span></div>
-              <div>Link Pendaftaran Konsultasi: <span style="color: #7C3AED; font-weight: 600;">forms.gle/DaftarKonsultasiSimpulDiri</span></div>
+              <div>Link Jadwal Konsultasi: <span
+                  style="color: #7C3AED; font-weight: 600;">docs.google.com/spreadsheets/jadwal-konsultasi-simpuldiri</span>
+              </div>
+              <div>Link Pendaftaran Konsultasi: <span
+                  style="color: #7C3AED; font-weight: 600;">forms.gle/DaftarKonsultasiSimpulDiri</span></div>
             </div>
           </div>
 
@@ -284,7 +300,8 @@
             <a href="tes-minat.html" class="btn-primary-lg">
               <span>Kembali ke Tes Minat &amp; Bakat</span>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
               </svg>
             </a>
           </div>
@@ -297,9 +314,17 @@
     <div class="container footer-inner">
       <a href="dashboard.html" class="brand-logo">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
-            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M15.125 6.875C15.125 9.15165 13.2766 11 11 11C8.72335 11 6.875 9.15165 6.875 6.875C6.875 4.59835 8.72335 2.75 11 2.75C13.2766 2.75 15.125 4.59835 15.125 6.875V6.875"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path
+              d="M6.875 15.125C6.875 17.4016 8.72335 19.25 11 19.25C13.2766 19.25 15.125 17.4016 15.125 15.125C15.125 12.8484 13.2766 11 11 11C8.72335 11 6.875 12.8484 6.875 15.125V15.125"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path d="M12.8335 9.16699L16.5002 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
+            <path d="M5.5 9.16699L9.16667 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
           </svg>
         </span>
         <span class="brand-name">SimpulDiri.id</span>
@@ -311,4 +336,5 @@
   <script src="../js/components.js"></script>
   <script src="../js/soal-tes.js"></script>
 </body>
+
 </html>

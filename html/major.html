@@ -1,27 +1,35 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Major — Temukan Jurusan Sesuai Potensimu | Simpul Diri ID</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="../css/major.css" />
   <link rel="stylesheet" href="../css/components.css" />
 </head>
+
 <body>
 
   <header class="app-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
-            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M15.125 6.875C15.125 9.15165 13.2766 11 11 11C8.72335 11 6.875 9.15165 6.875 6.875C6.875 4.59835 8.72335 2.75 11 2.75C13.2766 2.75 15.125 4.59835 15.125 6.875V6.875"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path
+              d="M6.875 15.125C6.875 17.4016 8.72335 19.25 11 19.25C13.2766 19.25 15.125 17.4016 15.125 15.125C15.125 12.8484 13.2766 11 11 11C8.72335 11 6.875 12.8484 6.875 15.125V15.125"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path d="M12.833 9.16699L16.4997 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
+            <path d="M5.5 9.16699L9.16667 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
           </svg>
         </span>
         <span class="brand-name">Simpul Diri ID</span>
@@ -40,7 +48,8 @@
             <span class="user-avatar" id="userAvatarInitials">AP</span>
             <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
             <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </button>
 
@@ -49,15 +58,18 @@
               <strong id="dropdownUserName">Arlov Pratama</strong>
               <span id="dropdownUserEmail">arlov.pratama@simpuldiri.id</span>
             </div>
-            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="profile">Profil Saya</button>
-            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="privacy">Pengaturan Privasi</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="profile">Profil
+              Saya</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="privacy">Pengaturan
+              Privasi</button>
             <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="help">Bantuan</button>
             <div class="user-dropdown-divider"></div>
             <a href="index.html" class="user-dropdown-item is-logout" role="menuitem" id="logoutBtn">Keluar</a>
           </div>
         </div>
 
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi"
+          aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -79,7 +91,8 @@
       <div class="container">
         <h1>Temukan Jurusan yang Sesuai dengan Potensimu</h1>
         <p class="page-subtitle">
-          Jelajahi berbagai jurusan kuliah dan temukan bidang pendidikan yang sesuai dengan minat serta tujuan masa depanmu.
+          Jelajahi berbagai jurusan kuliah dan temukan bidang pendidikan yang sesuai dengan minat serta tujuan masa
+          depanmu.
         </p>
 
         <div class="search-filter-row">
@@ -88,12 +101,9 @@
               <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.9" />
               <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
             </svg>
-            <input
-              type="search"
-              id="majorSearchInput"
+            <input type="search" id="majorSearchInput"
               placeholder="Cari jurusan kuliah, bidang keilmuan, atau kampus impian..."
-              aria-label="Cari jurusan kuliah"
-            />
+              aria-label="Cari jurusan kuliah" />
           </div>
           <button type="button" class="filter-toggle-btn" id="filterResetBtn">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -122,7 +132,8 @@
           <div>
             <h2>Jurusan yang Direkomendasikan untukmu</h2>
             <p id="recommendedSubtitle">
-              Berdasarkan dominasi klaster <strong class="accent-text">Investigatif &amp; Artistik</strong> profil <strong id="profileOwnerLabel">Arlov Pratama</strong>
+              Berdasarkan dominasi klaster <strong class="accent-text">Investigatif &amp; Artistik</strong> profil
+              <strong id="profileOwnerLabel">Arlov Pratama</strong>
             </p>
           </div>
           <span class="updated-meta">Diperbarui: 1 Desember 2026</span>
@@ -142,7 +153,8 @@
           <button type="button" class="link-arrow-btn" id="showAllMajorsBtn">
             <span>Lihat Semua Jurusan</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
             </svg>
           </button>
         </div>
@@ -157,7 +169,8 @@
             </svg>
           </span>
           <h4>Jurusan belum bisa ditampilkan</h4>
-          <p>Tidak ada program studi yang cocok dengan pencarianmu. Coba atur ulang filter untuk melihat semua jurusan.</p>
+          <p>Tidak ada program studi yang cocok dengan pencarianmu. Coba atur ulang filter untuk melihat semua jurusan.
+          </p>
           <button type="button" class="sd-btn-outline" id="majorEmptyResetBtn">Coba Lagi</button>
         </div>
       </div>
@@ -181,10 +194,19 @@
     <div class="container footer-inner">
       <a href="dashboard.html" class="brand-logo">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
-            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M15.125 6.875C15.125 9.15165 13.2766 11 11 11C8.72335 11 6.875 9.15165 6.875 6.875C6.875 4.59835 8.72335 2.75 11 2.75C13.2766 2.75 15.125 4.59835 15.125 6.875V6.875"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path
+              d="M6.875 15.125C6.875 17.4016 8.72335 19.25 11 19.25C13.2766 19.25 15.125 17.4016 15.125 15.125C15.125 12.8484 13.2766 11 11 11C8.72335 11 6.875 12.8484 6.875 15.125V15.125"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+            <path d="M12.8335 9.16699L16.5002 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
+            <path d="M5.5 9.16699L9.16667 12.8337" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+              stroke="white" />
           </svg>
+
         </span>
         <span class="brand-name">SimpulDiri.id</span>
       </a>
@@ -195,4 +217,5 @@
   <script src="../js/components.js"></script>
   <script src="../js/major.js"></script>
 </body>
+
 </html>

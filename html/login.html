@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Masuk — Simpul Diri ID</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="../css/login.css" />
   <link rel="stylesheet" href="../css/components.css" />
 </head>
+
 <body>
   <a href="index.html" class="back-home-pill" aria-label="Kembali ke Beranda">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
     </svg>
     <span>Beranda</span>
   </a>
@@ -37,17 +38,12 @@
             <span class="input-icon" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
-                <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
               </svg>
             </span>
-            <input
-              type="email"
-              id="loginEmail"
-              name="email"
-              placeholder="nama@email.com"
-              autocomplete="email"
-              required
-            />
+            <input type="email" id="loginEmail" name="email" placeholder="nama@email.com" autocomplete="email"
+              required />
           </div>
           <span class="field-error" id="loginEmailError"></span>
         </div>
@@ -64,29 +60,22 @@
                 <path d="M8 11V7.5a4 4 0 1 1 8 0V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
               </svg>
             </span>
-            <input
-              type="password"
-              id="loginPassword"
-              name="password"
-              placeholder="Minimal 8 karakter"
-              autocomplete="current-password"
-              minlength="8"
-              required
-            />
-            <button
-              type="button"
-              class="toggle-password-btn"
-              data-toggle-target="loginPassword"
-              aria-label="Tampilkan kata sandi"
-              aria-pressed="false"
-            >
+            <input type="password" id="loginPassword" name="password" placeholder="Minimal 8 karakter"
+              autocomplete="current-password" minlength="8" required />
+            <button type="button" class="toggle-password-btn" data-toggle-target="loginPassword"
+              aria-label="Tampilkan kata sandi" aria-pressed="false">
               <svg class="icon-eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <path d="M3 3l18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                <path d="M10.58 10.58a2 2 0 0 0 2.83 2.83" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                <path d="M9.88 5.09A9.77 9.77 0 0 1 12 4.88c5.2 0 9 5.12 9.75 7.12a11.35 11.35 0 0 1-3.11 4.44M6.61 6.61A11.4 11.4 0 0 0 2.25 12C3 14 6.8 19.12 12 19.12c1.61 0 3.12-.48 4.44-1.26" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M10.58 10.58a2 2 0 0 0 2.83 2.83" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" />
+                <path
+                  d="M9.88 5.09A9.77 9.77 0 0 1 12 4.88c5.2 0 9 5.12 9.75 7.12a11.35 11.35 0 0 1-3.11 4.44M6.61 6.61A11.4 11.4 0 0 0 2.25 12C3 14 6.8 19.12 12 19.12c1.61 0 3.12-.48 4.44-1.26"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
               <svg class="icon-eye-on" width="18" height="18" viewBox="0 0 24 24" fill="none" hidden>
-                <path d="M2.25 12C3 9.95 6.8 4.88 12 4.88S21 9.95 21.75 12C21 14.05 17.2 19.12 12 19.12S3 14.05 2.25 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path
+                  d="M2.25 12C3 9.95 6.8 4.88 12 4.88S21 9.95 21.75 12C21 14.05 17.2 19.12 12 19.12S3 14.05 2.25 12Z"
+                  stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
                 <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
               </svg>
             </button>
@@ -97,7 +86,8 @@
         <button type="submit" class="btn-submit-pill">
           <span>Masuk</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"
+              stroke-linejoin="round" />
           </svg>
         </button>
 
@@ -106,12 +96,21 @@
         </div>
 
         <button type="button" class="btn-google-pill" id="googleLoginBtn">
-          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="#EA4335" d="M12 10.2v3.9h5.45c-.24 1.25-.98 2.3-2.08 3l3.36 2.6c1.96-1.8 3.09-4.46 3.09-7.63 0-.74-.07-1.45-.19-2.14H12Z" />
-            <path fill="#34A853" d="M12 22c2.81 0 5.17-.93 6.89-2.52l-3.36-2.6c-.93.62-2.12.99-3.53.99-2.71 0-5.01-1.83-5.83-4.3H2.7v2.7A10.4 10.4 0 0 0 12 22Z" />
-            <path fill="#4A90E2" d="M6.17 13.57A6.24 6.24 0 0 1 5.84 11.6c0-.68.12-1.35.33-1.97V6.93H2.7A10.4 10.4 0 0 0 1.6 11.6c0 1.68.4 3.27 1.1 4.67l3.47-2.7Z" />
-            <path fill="#FBBC05" d="M12 5.33c1.53 0 2.9.53 3.98 1.56l2.98-2.98C17.16 2.23 14.8 1.2 12 1.2 7.93 1.2 4.42 3.54 2.7 6.93l3.47 2.7c.82-2.47 3.12-4.3 5.83-4.3Z" />
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M18.8 10.208C18.8 9.55801 18.7417 8.93301 18.6333 8.33301H10V11.883H14.9333C14.7167 13.0247 14.0667 13.9913 13.0917 14.6413V16.9497H16.0667C17.8 15.3497 18.8 12.9997 18.8 10.208V10.208"
+              fill="#4285F4" />
+            <path
+              d="M9.99998 19.1667C12.475 19.1667 14.55 18.35 16.0667 16.95L13.0917 14.6417C12.275 15.1917 11.2333 15.525 9.99998 15.525C7.61665 15.525 5.59165 13.9167 4.86665 11.75H1.81665V14.1167C3.32498 17.1083 6.41665 19.1667 9.99998 19.1667V19.1667"
+              fill="#34A853" />
+            <path
+              d="M4.86659 11.7421C4.68325 11.1921 4.57492 10.6088 4.57492 10.0005C4.57492 9.39212 4.68325 8.80879 4.86659 8.25879V5.88379H1.81659C1.19159 7.12546 0.833252 8.51712 0.833252 10.0005C0.833252 11.4838 1.19159 12.8755 1.81659 14.1171L4.19159 12.2671L4.86659 11.7421V11.7421"
+              fill="#FBBC05" />
+            <path
+              d="M9.99998 4.48301C11.35 4.48301 12.55 4.94967 13.5083 5.84967L16.1333 3.22467C14.5417 1.74134 12.475 0.833008 9.99998 0.833008C6.41665 0.833008 3.32498 2.89134 1.81665 5.88301L4.86665 8.24967C5.59165 6.08301 7.61665 4.48301 9.99998 4.48301V4.48301"
+              fill="#EA4335" />
           </svg>
+
           <span>Google</span>
         </button>
 
@@ -125,4 +124,5 @@
   <script src="../js/components.js"></script>
   <script src="../js/login.js"></script>
 </body>
+
 </html>

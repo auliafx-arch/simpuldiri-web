@@ -481,12 +481,29 @@ img {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
-.badge-pink { color: #db2777; }
-.badge-blue { color: #2563eb; }
-.badge-green { color: #16a34a; }
-.badge-amber { color: #d97706; }
-.badge-orange { color: #ea580c; }
-.badge-purple { color: #7054d8; }
+.badge-pink {
+  color: #db2777;
+}
+
+.badge-blue {
+  color: #2563eb;
+}
+
+.badge-green {
+  color: #16a34a;
+}
+
+.badge-amber {
+  color: #d97706;
+}
+
+.badge-orange {
+  color: #ea580c;
+}
+
+.badge-purple {
+  color: #7054d8;
+}
 
 .featured-card h3 {
   margin: 0 0 6px;
@@ -850,6 +867,7 @@ img {
 .app-footer {
   border-top: 1px solid #f0eef5;
   padding: 24px 0;
+  background-color: #f5f5f5;
 }
 
 .footer-inner {
@@ -866,6 +884,7 @@ img {
 }
 
 @media (max-width: 1024px) {
+
   .emerging-grid-4,
   .database-grid-4 {
     grid-template-columns: repeat(2, 1fr);

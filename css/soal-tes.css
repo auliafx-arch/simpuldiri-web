@@ -558,9 +558,17 @@ button {
   display: inline-block;
 }
 
-.dot-answered { background-color: var(--purple-primary); }
-.dot-empty { border: 1.5px solid #cbd5e1; }
-.dot-active { border: 2px solid var(--purple-primary); }
+.dot-answered {
+  background-color: var(--purple-primary);
+}
+
+.dot-empty {
+  border: 1.5px solid #cbd5e1;
+}
+
+.dot-active {
+  border: 2px solid var(--purple-primary);
+}
 
 .question-num-grid {
   display: grid;
@@ -1005,6 +1013,7 @@ button {
   border-top: 1px solid #f0eef5;
   background-color: #ffffff;
   padding: 24px 0;
+  background-color: #f5f5f5;
 }
 
 .footer-inner {
