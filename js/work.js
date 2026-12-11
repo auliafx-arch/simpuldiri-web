@@ -311,7 +311,7 @@
       abbr: 'BM',
       bg: '#ffffff',
       color: '#003d79',
-      image: '../assets/work-data-analyst.png',
+      image: '../assets/mandiri.jpg',
       companyDesc:
         'Bank BUMN terbesar di Indonesia yang aktif merekrut talenta muda digital, analis data, dan calon pemimpin perbankan melalui jalur akselerasi karier.',
       logoSvg:
@@ -330,7 +330,7 @@
       abbr: 'BCA',
       bg: '#005baa',
       color: '#ffffff',
-      image: '../assets/work-uxui.png',
+      image: '../assets/bca.jpg',
       companyDesc:
         'Institusi perbankan swasta terkemuka dengan ekosistem transaksi digital modern, membuka program pelatihan intensif bagi lulusan teknologi, desain, dan bisnis.',
       logoSvg:
@@ -349,7 +349,7 @@
       abbr: 'TLK',
       bg: '#ffffff',
       color: '#e11d48',
-      image: '../assets/karier-informatika.png',
+      image: '../assets/telkom.jpg',
       companyDesc:
         'Perusahaan telekomunikasi digital milik negara yang membangun konektivitas, cloud, dan solusi AI nasional dengan budaya kerja kolaboratif.',
       logoSvg:
@@ -368,7 +368,7 @@
       abbr: 'PTM',
       bg: '#ffffff',
       color: '#059669',
-      image: '../assets/work-renewable.png',
+      image: '../assets/pertamina.jpg',
       companyDesc:
         'Perusahaan energi nasional yang tengah bertransformasi menuju energi baru terbarukan, dekarbonisasi industri, dan teknologi keberlanjutan.',
       logoSvg:
@@ -387,7 +387,7 @@
       abbr: 'TKP',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/work-growth.png',
+      image: '../assets/tokopedia.jpg',
       companyDesc:
         'Perusahaan teknologi perdagangan digital yang memberdayakan jutaan UMKM di Indonesia melalui rekayasa perangkat lunak, analitik data, dan inovasi produk.',
       logoSvg:
@@ -406,7 +406,7 @@
       abbr: 'GJK',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/work-product-manager.png',
+      image: '../assets/gojek.jpg',
       companyDesc:
         'Platform teknologi on-demand terdepan di Asia Tenggara yang menggabungkan rekayasa sistem skala tinggi, machine learning, dan desain produk yang berdampak sosial.',
       logoSvg:

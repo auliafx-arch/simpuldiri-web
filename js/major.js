@@ -209,7 +209,7 @@
       abbr: 'UI',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-sistem-informasi.png',
+      image: '../assets/ui.jpg',
       profileDesc:
         'Universitas riset terkemuka dengan ekosistem multidisiplin yang kuat di bidang teknologi informasi, psikologi, komunikasi, dan manajemen bisnis.',
       logoSvg:
@@ -230,7 +230,7 @@
       abbr: 'ITB',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-informatika.png',
+      image: '../assets/itb.jpg',
       profileDesc:
         'Pelopor pendidikan tinggi teknik, sains, seni rupa, dan bisnis di Indonesia dengan jaringan riset industri serta inkubasi startup teknologi yang matang.',
       logoSvg:
@@ -251,7 +251,7 @@
       abbr: 'UGM',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-psikologi.png',
+      image: '../assets/ugm.jpg',
       profileDesc:
         'Kampus kerakyatan dan riset bertaraf internasional dengan keunggulan pada ilmu komputer, psikologi, komunikasi sosial, serta kepemimpinan bisnis.',
       logoSvg:
@@ -272,7 +272,7 @@
       abbr: 'UB',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-komunikasi.png',
+      image: '../assets/ub.jpg',
       profileDesc:
         'Perguruan tinggi unggulan di Jawa Timur yang dikenal dengan Fakultas Ilmu Komputer (FILKOM) yang progresif serta ekosistem kewirausahaan mahasiswa.',
       logoSvg:
@@ -293,7 +293,7 @@
       abbr: 'UA',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-biomedis.png',
+      image: '../assets/unair.jpg',
       profileDesc:
         'Pusat unggulan riset kesehatan, rekayasa biomedis, sistem informasi, dan ilmu sosial-humaniora dengan kolaborasi rumah sakit pendidikan berstandar global.',
       logoSvg:
@@ -314,7 +314,7 @@
       abbr: 'ITS',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/karier-dkv.png',
+      image: '../assets/its.jpg',
       profileDesc:
         'Institut teknologi maritim, rekayasa, komputasi, dan desain produk digital terdepan yang melahirkan talenta rekayasa industri dan teknologi kreatif.',
       logoSvg:
