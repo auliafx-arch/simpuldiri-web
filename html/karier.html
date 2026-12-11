@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Major — Temukan Jurusan Sesuai Potensimu | Simpul Diri ID</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/karier.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR INTERNAL ================= -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">Simpul Diri ID</span>
+      </a>
+
+      <nav class="nav-pill-group" aria-label="Navigasi Aplikasi">
+        <a href="dashboard.html" class="nav-pill-link">Dashboard</a>
+        <a href="work.html" class="nav-pill-link">Work</a>
+        <a href="karier.html" class="nav-pill-link is-active" aria-current="page">Major</a>
+        <a href="tes-minat.html" class="nav-pill-link">Tes Minat &amp; Bakat</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="user-menu-wrap" id="userMenuWrap">
+          <button type="button" class="user-menu-trigger" id="userMenuBtn" aria-expanded="false" aria-haspopup="menu">
+            <span class="user-avatar" id="userAvatarInitials">AP</span>
+            <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
+            <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="user-dropdown" id="userDropdown" role="menu" hidden>
+            <div class="user-dropdown-header">
+              <strong id="dropdownUserName">Arlov Pratama</strong>
+              <span id="dropdownUserEmail">arlov.pratama@simpuldiri.id</span>
+            </div>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="profile">Profil Saya</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="privacy">Pengaturan Privasi</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="help">Bantuan</button>
+            <div class="user-dropdown-divider"></div>
+            <a href="index.html" class="user-dropdown-item is-logout" role="menuitem" id="logoutBtn">Keluar</a>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="dashboard.html" class="mobile-nav-link">Dashboard</a>
+        <a href="work.html" class="mobile-nav-link">Work</a>
+        <a href="karier.html" class="mobile-nav-link is-active">Major</a>
+        <a href="tes-minat.html" class="mobile-nav-link">Tes Minat &amp; Bakat</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO & SEARCH ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Temukan Jurusan yang Sesuai dengan Potensimu</h1>
+        <p class="page-subtitle">
+          Jelajahi berbagai jurusan kuliah dan temukan bidang pendidikan yang sesuai dengan minat serta tujuan masa depanmu.
+        </p>
+
+        <div class="search-filter-row">
+          <div class="search-input-wrap">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.9" />
+              <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="majorSearchInput"
+              placeholder="Cari jurusan kuliah, bidang keilmuan, atau kampus impian..."
+              aria-label="Cari jurusan kuliah"
+            />
+          </div>
+          <button type="button" class="filter-toggle-btn" id="filterResetBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>Filter</span>
+          </button>
+        </div>
+
+        <div class="category-pills" id="majorCategoryPills" role="tablist" aria-label="Kategori Jurusan">
+          <button type="button" class="cat-pill is-active" data-category="all">Semua Kategori</button>
+          <button type="button" class="cat-pill" data-category="Teknologi & Digital">Teknologi &amp; Digital</button>
+          <button type="button" class="cat-pill" data-category="Bisnis & Manajemen">Bisnis &amp; Manajemen</button>
+          <button type="button" class="cat-pill" data-category="Kreatif & Desain">Kreatif &amp; Desain</button>
+          <button type="button" class="cat-pill" data-category="Sains & Analitika">Sains &amp; Analitika</button>
+          <button type="button" class="cat-pill" data-category="Kesehatan">Kesehatan</button>
+          <button type="button" class="cat-pill" data-category="Teknik & Rekayasa">Teknik &amp; Rekayasa</button>
+          <button type="button" class="cat-pill" data-category="Sosial & Pendidikan">Sosial &amp; Pendidikan</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JURUSAN REKOMENDASI ================= -->
+    <section class="karier-section" id="recommendedMajorsSection">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>Jurusan yang Direkomendasikan untukmu</h2>
+            <p id="recommendedSubtitle">
+              Berdasarkan dominasi klaster <strong class="accent-text">Investigatif &amp; Artistik</strong> profil <strong id="profileOwnerLabel">Arlov Pratama</strong>
+            </p>
+          </div>
+          <span class="updated-meta">Diperbarui: 1 Desember 2026</span>
+        </div>
+
+        <div class="recommended-grid-3" id="recommendedMajorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= JURUSAN TERPOPULER ================= -->
+    <section class="karier-section" id="popularMajorsSection">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>&#8599; Jurusan Terpopuler &amp; Paling Diminati di Indonesia</h2>
+            <p>Pilihan program studi favorit dengan peluang karier luas di berbagai sektor industri</p>
+          </div>
+          <button type="button" class="link-arrow-btn" id="showAllMajorsBtn">
+            <span>Lihat Semua Jurusan</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="popular-grid-4" id="popularMajorsGrid"></div>
+
+        <!-- Empty / Error State (ArahMasa/ErrorState.png) -->
+        <div class="am-error-card" id="majorEmptyState" hidden>
+          <span class="am-error-card-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" />
+              <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          <h4>Jurusan belum bisa ditampilkan</h4>
+          <p>Tidak ada program studi yang cocok dengan pencarianmu. Coba atur ulang filter untuk melihat semua jurusan.</p>
+          <button type="button" class="am-btn-outline" id="majorEmptyResetBtn">Coba Lagi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UNIVERSITAS PILIHAN ================= -->
+    <section class="karier-section universities-section" id="universitiesSection">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>Universitas yang Menawarkan Jurusan Pilihan</h2>
+            <p>Perguruan tinggi unggulan di Indonesia dengan program studi terakreditasi</p>
+          </div>
+        </div>
+
+        <div class="universities-grid-3" id="universitiesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <a href="dashboard.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">SimpulDiri.id</span>
+      </a>
+      <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal-backdrop" id="majorModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="majorModalTitle">
+      <div class="modal-header">
+        <div class="modal-header-main">
+          <span class="modal-icon-orange" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 4 3 8.5 12 13l9-4.5L12 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              <path d="M6 10.5v5.5c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          <div>
+            <span class="modal-badge" id="majorModalBadge">Program Studi</span>
+            <h3 id="majorModalTitle">Nama Jurusan</h3>
+          </div>
+        </div>
+        <button type="button" class="modal-close-btn" id="majorModalClose" aria-label="Tutup modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="majorModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline-sm" id="majorModalDismiss">Tutup</button>
+        <a href="work.html" class="btn-primary-sm" id="majorModalCta">Lihat Prospek Karier</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/karier.js"></script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tes Minat &amp; Bakat — Simpul Diri ID</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/tes-minat.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR INTERNAL ================= -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">Simpul Diri ID</span>
+      </a>
+
+      <nav class="nav-pill-group" aria-label="Navigasi Aplikasi">
+        <a href="dashboard.html" class="nav-pill-link">Dashboard</a>
+        <a href="work.html" class="nav-pill-link">Work</a>
+        <a href="karier.html" class="nav-pill-link">Major</a>
+        <a href="tes-minat.html" class="nav-pill-link is-active" aria-current="page">Tes Minat &amp; Bakat</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="user-menu-wrap" id="userMenuWrap">
+          <button type="button" class="user-menu-trigger" id="userMenuBtn" aria-expanded="false" aria-haspopup="menu">
+            <span class="user-avatar" id="userAvatarInitials">AP</span>
+            <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
+            <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="user-dropdown" id="userDropdown" role="menu" hidden>
+            <div class="user-dropdown-header">
+              <strong id="dropdownUserName">Arlov Pratama</strong>
+              <span id="dropdownUserEmail">arlov.pratama@simpuldiri.id</span>
+            </div>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="profile">Profil Saya</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="privacy">Pengaturan Privasi</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="help">Bantuan</button>
+            <div class="user-dropdown-divider"></div>
+            <a href="index.html" class="user-dropdown-item is-logout" role="menuitem" id="logoutBtn">Keluar</a>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="dashboard.html" class="mobile-nav-link">Dashboard</a>
+        <a href="work.html" class="mobile-nav-link">Work</a>
+        <a href="karier.html" class="mobile-nav-link">Major</a>
+        <a href="tes-minat.html" class="mobile-nav-link is-active">Tes Minat &amp; Bakat</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO BANNER ================= -->
+    <section class="tes-hero-section">
+      <div class="container">
+        <div class="tes-hero-banner">
+          <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+          <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+          <div class="tes-hero-content">
+            <h1>Mulai Tes Minat &amp; Bakat</h1>
+            <p>
+              Temukan pemetaan potensi diri, preferensi cara kerja, kecocokan jurusan kuliah, dan arah karier masa
+              depan melalui asesmen komprehensif terstandarisasi John L. Holland (RIASEC).
+            </p>
+
+            <div class="hero-check-list">
+              <span class="hero-check-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" fill="rgba(255,255,255,0.22)" />
+                  <path d="m8.5 12.2 2.3 2.3 4.7-4.8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>10–30 Butir Pertanyaan</span>
+              </span>
+              <span class="hero-check-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" fill="rgba(255,255,255,0.22)" />
+                  <path d="m8.5 12.2 2.3 2.3 4.7-4.8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Hasil Instan &amp; Rinci</span>
+              </span>
+              <span class="hero-check-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" fill="rgba(255,255,255,0.22)" />
+                  <path d="m8.5 12.2 2.3 2.3 4.7-4.8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Standar &amp; Bebas Biaya</span>
+              </span>
+            </div>
+
+            <a href="soal-tes.html" class="btn-start-white">
+              <span>Mulai Tes Sekarang</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DETAIL & INFORMASI ASESMEN ================= -->
+    <section class="tes-section">
+      <div class="container">
+        <div class="section-row-head">
+          <h2>Detail &amp; Informasi Asesmen</h2>
+          <span class="head-note">Dirancang praktis dan ramah pengguna di segala perangkat</span>
+        </div>
+
+        <div class="info-grid-4">
+          <article class="info-card pastel-blue">
+            <span class="info-icon icon-blue" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.9" />
+                <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="info-eyebrow">Estimasi Durasi</span>
+            <h3>15 – 20 Menit</h3>
+            <p>
+              Pertanyaan situasional tanpa batasan waktu kaku, dirancang agar refleksi berjalan santai dan alami.
+            </p>
+          </article>
+
+          <article class="info-card pastel-green">
+            <span class="info-icon icon-green" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.9" />
+                <path d="M12 3v2m0 14v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="info-eyebrow">Tujuan Asesmen</span>
+            <h3>Pemetaan RIASEC</h3>
+            <p>
+              Mengukur kecenderungan tipe kepribadian kerja (Realistic, Investigative, Artistic, Social, Enterprising, Conventional).
+            </p>
+          </article>
+
+          <article class="info-card pastel-yellow">
+            <span class="info-icon icon-amber" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.9" />
+                <path d="M9 10h6M9 14h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="info-eyebrow">Format Pengerjaan</span>
+            <h3>Pilihan Ganda Adaptif</h3>
+            <p>
+              Skenario pengerjaan praktikal sehari-hari tanpa jawaban benar/salah, tersimpan otomatis per butir soal.
+            </p>
+          </article>
+
+          <article class="info-card pastel-pink">
+            <span class="info-icon icon-pink" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="info-eyebrow">Validitas &amp; Standarisasi</span>
+            <h3>Kurikulum Nasional</h3>
+            <p>
+              Instrumen psikometri tervalidasi yang telah disesuaikan dengan spektrum program studi dan industri Indonesia terkini.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAMPAK TERHADAP RENCANA STUDI ================= -->
+    <section class="tes-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Dampak Terhadap Rencana Studi &amp; Karier Masa Depan</h2>
+          <p>Bukan sekadar skor angka, melainkan panduan navigasi keputusan strategis untuk pendidikan dan dunia kerja.</p>
+        </div>
+
+        <div class="impact-grid-3">
+          <article class="impact-card">
+            <span class="impact-icon icon-purple" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="m12 4 9 4.5-9 4.5-9-4.5L12 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M6 10.5V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Akurasi Pemilihan Jurusan Kuliah</h3>
+            <p>
+              Menghindari fenomena salah jurusan dengan menghubungkan minat alamimu ke kurikulum spesifik pada lebih
+              dari 140+ program studi sarjana &amp; vokasi terakreditasi.
+            </p>
+            <span class="impact-pill pill-purple">Rekomendasi Top 3 Jurusan Terpadu</span>
+          </article>
+
+          <article class="impact-card">
+            <span class="impact-icon icon-blue" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M4 17 10 11l4 4 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Arah &amp; Prospek Karier Relevan 2025+</h3>
+            <p>
+              Memetakan potensi ke bidang profesi modern yang sedang bertumbuh, lengkap dengan proyeksi kebutuhan
+              industri, estimasi jenjang karier, dan keahlian esensial.
+            </p>
+            <span class="impact-pill pill-blue">Panduan Jalur Karier Realistis</span>
+          </article>
+
+          <article class="impact-card">
+            <span class="impact-icon icon-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Pemahaman Kekuatan Autentik Diri</h3>
+            <p>
+              Memperjelas gaya kerja, dinamika pemecahan masalah, dan lingkungan kolaborasi yang paling membantumu
+              berkembang secara optimal dan percaya diri.
+            </p>
+            <span class="impact-pill pill-green">Laporan Profil Kepribadian Komprehensif</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PANDUAN PRAKTIS SEBELUM MEMULAI ================= -->
+    <section class="guide-section">
+      <div class="container">
+        <div class="guide-box">
+          <h2>Panduan Praktis Sebelum Memulai</h2>
+
+          <div class="guide-grid-4">
+            <article class="guide-step-card">
+              <span class="guide-num">1</span>
+              <h3>Jawab Berdasarkan Realitas Diri</h3>
+              <p>
+                Pilihlah opsi yang paling mencerminkan kepribadianmu apa adanya, bukan apa yang dianggap ideal oleh orang lain.
+              </p>
+            </article>
+
+            <article class="guide-step-card">
+              <span class="guide-num">2</span>
+              <h3>Bebas Nilai Benar / Salah</h3>
+              <p>
+                Semua respon bernilai valid. Tidak ada jawaban salah dalam asesmen minat, setiap keunikan memiliki arahnya.
+              </p>
+            </article>
+
+            <article class="guide-step-card">
+              <span class="guide-num">3</span>
+              <h3>Pilih Tempat yang Tenang</h3>
+              <p>
+                Sediakan waktu 15 menit tanpa distraksi agar setiap pertanyaan dapat dijawab dengan fokus dan jernih.
+              </p>
+            </article>
+
+            <article class="guide-step-card">
+              <span class="guide-num">4</span>
+              <h3>Hasil &amp; Unduh PDF Instan</h3>
+              <p>
+                Skor holistik, rekomendasi jurusan kuliah, dan dokumen ringkasan hasil dapat langsung dilihat dan dibagikan.
+              </p>
+            </article>
+          </div>
+
+          <div class="guide-footer-row">
+            <button type="button" class="methodology-link" id="methodologyBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path d="M9.5 9.5a2.5 2.5 0 1 1 3.7 2.2c-.8.45-1.2 1-1.2 1.8m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Punya pertanyaan seputar metodologi? Hubungi Konselor Simpul Diri</span>
+            </button>
+
+            <a href="soal-tes.html" class="btn-purple-cta">
+              <span>Siap &amp; Mulai Sekarang</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <polygon points="6,4 20,12 6,20" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <a href="dashboard.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">SimpulDiri.id</span>
+      </a>
+      <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal-backdrop" id="tesModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="tesModalTitle">
+      <div class="modal-header">
+        <div class="modal-header-main">
+          <span class="modal-icon-orange" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+              <path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <div>
+            <span class="modal-badge" id="tesModalBadge">Metodologi RIASEC</span>
+            <h3 id="tesModalTitle">Tentang Asesmen John L. Holland</h3>
+          </div>
+        </div>
+        <button type="button" class="modal-close-btn" id="tesModalClose" aria-label="Tutup modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="tesModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline-sm" id="tesModalDismiss">Tutup</button>
+        <a href="soal-tes.html" class="btn-primary-sm" id="tesModalCta">Mulai Tes Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/tes-minat.js"></script>
+</body>
+</html>

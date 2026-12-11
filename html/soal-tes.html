@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soal Tes Minat &amp; Bakat — Simpul Diri ID</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/soal-tes.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR INTERNAL ================= -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">Simpul Diri ID</span>
+      </a>
+
+      <nav class="nav-pill-group" aria-label="Navigasi Aplikasi">
+        <a href="dashboard.html" class="nav-pill-link">Dashboard</a>
+        <a href="work.html" class="nav-pill-link">Work</a>
+        <a href="karier.html" class="nav-pill-link">Major</a>
+        <a href="tes-minat.html" class="nav-pill-link is-active" aria-current="page">Tes Minat &amp; Bakat</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="user-menu-wrap" id="userMenuWrap">
+          <button type="button" class="user-menu-trigger" id="userMenuBtn" aria-expanded="false" aria-haspopup="menu">
+            <span class="user-avatar" id="userAvatarInitials">AP</span>
+            <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
+            <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="user-dropdown" id="userDropdown" role="menu" hidden>
+            <div class="user-dropdown-header">
+              <strong id="dropdownUserName">Arlov Pratama</strong>
+              <span id="dropdownUserEmail">arlov.pratama@simpuldiri.id</span>
+            </div>
+            <button type="button" class="user-dropdown-item" role="menuitem" id="openProfileBtn">Profil Saya</button>
+            <div class="user-dropdown-divider"></div>
+            <a href="index.html" class="user-dropdown-item is-logout" role="menuitem">Keluar</a>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="dashboard.html" class="mobile-nav-link">Dashboard</a>
+        <a href="work.html" class="mobile-nav-link">Work</a>
+        <a href="karier.html" class="mobile-nav-link">Major</a>
+        <a href="tes-minat.html" class="mobile-nav-link is-active">Tes Minat &amp; Bakat</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="quiz-main">
+    <div class="container quiz-container">
+      <!-- ================= ASSESSMENT HEADER & PROGRESS ================= -->
+      <section class="quiz-card assessment-header-card" id="assessmentHeaderCard">
+        <div class="assessment-top-row">
+          <div class="assessment-title-wrap">
+            <span class="module-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.9" />
+                <path d="M12 3v2m0 14v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <div class="module-meta-line">
+                <span class="module-pill" id="moduleBadge">MODUL 01</span>
+                <span class="module-sublabel" id="moduleSubtitle">Pola Berpikir &amp; Pemecahan Masalah</span>
+              </div>
+              <h1>Tes Minat &amp; Bakat: Preferensi Kerja &amp; Solusi Realistis</h1>
+            </div>
+          </div>
+
+          <div class="assessment-status-actions">
+            <span class="autosave-pill" id="autosavePill">
+              <span class="autosave-dot" aria-hidden="true"></span>
+              <span>Tersimpan Otomatis</span>
+            </span>
+            <button type="button" class="btn-save-exit" id="saveExitBtn">
+              <span>Simpan &amp; Keluar</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="progress-meta-row">
+          <div class="progress-left-meta">
+            <span class="soal-counter-pill" id="soalCounterPill">Soal 01 / 10</span>
+            <span class="time-estimate">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 7.5V12l2.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span id="timeEstimateLabel">Estimasi tersisa ~5 menit</span>
+            </span>
+          </div>
+          <span class="progress-right-meta">
+            Kemajuan Tes: <strong id="progressSummaryText">0 dari 10 Soal (0%)</strong>
+          </span>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+      </section>
+
+      <!-- ================= STEP INDICATOR & NUMBER GRID ================= -->
+      <section class="quiz-card nav-grid-card" id="navGridCard">
+        <div class="step-indicator-row" id="stepIndicatorRow">
+          <div class="step-item is-active" data-step-group="0">
+            <span class="step-circle"></span>
+            <div>
+              <strong>Pola Pikir</strong>
+              <span>Pertanyaan 1–4</span>
+            </div>
+          </div>
+          <div class="step-item" data-step-group="1">
+            <span class="step-circle"></span>
+            <div>
+              <strong>Gaya Kolaborasi</strong>
+              <span>Pertanyaan 5–7</span>
+            </div>
+          </div>
+          <div class="step-item" data-step-group="2">
+            <span class="step-circle"></span>
+            <div>
+              <strong>Preferensi Karier</strong>
+              <span>Pertanyaan 8–10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-grid-header">
+          <div class="nav-grid-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#7054d8" stroke-width="1.9" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" stroke="#7054d8" stroke-width="1.9" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" stroke="#7054d8" stroke-width="1.9" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" stroke="#7054d8" stroke-width="1.9" />
+            </svg>
+            <strong>Navigasi Nomor Soal</strong>
+            <span class="butir-pill">10 Butir</span>
+          </div>
+
+          <div class="legend-row">
+            <span class="legend-item"><i class="dot dot-answered"></i> Terjawab (<span id="answeredCount">0</span>)</span>
+            <span class="legend-item"><i class="dot dot-empty"></i> Belum Diisi (<span id="unansweredCount">10</span>)</span>
+            <span class="legend-item"><i class="dot dot-active"></i> Aktif</span>
+          </div>
+        </div>
+
+        <div class="question-num-grid" id="questionNumGrid"></div>
+      </section>
+
+      <!-- ================= ACTIVE QUESTION CARD ================= -->
+      <section class="quiz-card question-card" id="questionCard">
+        <div class="question-top-row">
+          <span class="question-eyebrow" id="questionEyebrow">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+              <path d="M9.5 9.5a2.5 2.5 0 1 1 3.7 2.2c-.8.45-1.2 1-1.2 1.8m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span>PERTANYAAN INTI #01</span>
+          </span>
+          <span class="choose-hint-pill">Pilih 1 Opsi Paling Sesuai</span>
+        </div>
+
+        <h2 class="question-prompt" id="questionPrompt">Memuat pertanyaan...</h2>
+
+        <div class="options-list" id="optionsList" role="radiogroup" aria-labelledby="questionPrompt"></div>
+
+        <div class="question-nav-footer">
+          <button type="button" class="btn-prev" id="prevQuestionBtn" disabled>
+            <span>&larr; Sebelumnya</span>
+          </button>
+          <button type="button" class="btn-next" id="nextQuestionBtn">
+            <span id="nextBtnLabel">Lanjut ke Soal 2</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= TIPS FOOTER ================= -->
+      <section class="tips-card" id="tipsCard">
+        <span class="tips-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5 1 1.2 1.1 2h5.4c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <div>
+          <strong>Tips Menjawab:</strong>
+          <p>
+            Pilihlah jawaban yang paling mencerminkan kepribadian alamimu secara spontan, tidak ada jawaban benar maupun
+            salah. Jawaban kamu akan memetakan potensi karier dan bidang studi yang paling kompatibel.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= RESULT SUMMARY (SHOWN ON COMPLETION) ================= -->
+      <section class="result-summary-card" id="resultSummarySection" hidden>
+        <div id="resultEmptyState" class="am-error-card" hidden>
+          <span class="am-error-card-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+              <path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <h4>Tes Belum Diisi</h4>
+          <p>Kamu belum menjawab pertanyaan asesmen apa pun. Silakan isi pertanyaan terlebih dahulu agar kami dapat memetakan kecenderungan minat dan rekomendasi jurusan serta kariermu.</p>
+          <button type="button" class="am-btn-cta" id="emptyResumeTestBtn">
+            <span>Mulai Isi Tes</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="resultFilledContent">
+          <div class="result-top-badge">
+            <span class="complete-dot" aria-hidden="true"></span>
+            <span id="resultCompleteBadge">Asesmen Selesai</span>
+          </div>
+
+          <h2 id="resultProfileTitle">Investigatif &amp; Artistik</h2>
+          <p class="result-subtitle" id="resultProfileDesc">
+            Kamu cenderung menikmati eksplorasi ide kreatif sekaligus pemecahan masalah berbasis analisis dan logika.
+          </p>
+
+          <div class="result-score-bar-wrap" id="resultSkillsBox">
+            <div class="result-score-head">
+              <span>Kecenderungan Utama &amp; Keunggulan</span>
+            </div>
+            <div id="resultSkillsList" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+          </div>
+
+          <div class="result-recommendations-grid">
+            <div class="result-rec-box">
+              <span class="rec-label">Rekomendasi Jurusan Kuliah</span>
+              <strong id="resultMajorsText">Informatika / Ilmu Komputer &amp; DKV</strong>
+              <a href="karier.html" class="rec-detail-link">Lihat Detail &rarr;</a>
+            </div>
+            <div class="result-rec-box">
+              <span class="rec-label">Rekomendasi Profesi Masa Depan</span>
+              <strong id="resultCareersText">UX/UI Designer, Data Analyst, Product Manager</strong>
+              <a href="work.html" class="rec-detail-link">Lihat Detail &rarr;</a>
+            </div>
+          </div>
+
+          <div class="result-mentor-box">
+            <h3>Jadwal Sesi Mentor 1-on-1</h3>
+            <p class="result-mentor-desc">
+              Pilih topik diskusi bersama praktisi industri untuk membahas hasil tes minat bakat, pemilihan jurusan kuliah, atau persiapan karier.
+            </p>
+            <strong class="result-mentor-sub">Slot Tersedia Minggu Ini:</strong>
+            <div class="result-mentor-links">
+              <div>Link Jadwal Konsultasi: <span style="color: #7C3AED; font-weight: 600;">docs.google.com/spreadsheets/jadwal-konsultasi-simpuldiri</span></div>
+              <div>Link Pendaftaran Konsultasi: <span style="color: #7C3AED; font-weight: 600;">forms.gle/DaftarKonsultasiSimpulDiri</span></div>
+            </div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn-outline-lg" id="retakeTestBtn">Ulangi Tes</button>
+            <a href="tes-minat.html" class="btn-primary-lg">
+              <span>Kembali ke Tes Minat &amp; Bakat</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <a href="dashboard.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">SimpulDiri.id</span>
+      </a>
+      <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
+    </div>
+  </footer>
+
+  <!-- ================= CONFIRMATION MODAL (ArahMasa/Modal.png) ================= -->
+  <div class="modal-backdrop" id="confirmModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+      <div class="modal-header-clean">
+        <div class="modal-title-row">
+          <span class="modal-icon-circle" id="confirmModalIcon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+          </span>
+          <h3 id="confirmModalTitle">Selesaikan assessment?</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="confirmModalClose" aria-label="Tutup modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body-clean">
+        <p id="confirmModalDesc"></p>
+        <div class="modal-note-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span id="confirmModalNote"></span>
+        </div>
+        <div class="modal-btn-row">
+          <button type="button" class="btn-outline-lg" id="confirmSecondaryBtn">Periksa Lagi</button>
+          <button type="button" class="btn-amber-cta" id="confirmPrimaryBtn">
+            <span id="confirmPrimaryLabel">Ya, Selesaikan</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/soal-tes.js"></script>
+</body>
+</html>

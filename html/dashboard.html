@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Simpul Diri ID</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../css/dashboard.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR INTERNAL ================= -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">Simpul Diri ID</span>
+      </a>
+
+      <nav class="nav-pill-group" aria-label="Navigasi Aplikasi">
+        <a href="dashboard.html" class="nav-pill-link is-active" aria-current="page">Dashboard</a>
+        <a href="work.html" class="nav-pill-link">Work</a>
+        <a href="karier.html" class="nav-pill-link">Major</a>
+        <a href="tes-minat.html" class="nav-pill-link">Tes Minat &amp; Bakat</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="user-menu-wrap" id="userMenuWrap">
+          <button
+            type="button"
+            class="user-menu-trigger"
+            id="userMenuBtn"
+            aria-expanded="false"
+            aria-haspopup="menu"
+          >
+            <span class="user-avatar" id="userAvatarInitials">AP</span>
+            <span class="user-display-name" id="userDisplayName">Arlov Pratama</span>
+            <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="user-dropdown" id="userDropdown" role="menu" hidden>
+            <div class="user-dropdown-header">
+              <strong id="dropdownUserName">Arlov Pratama</strong>
+              <span id="dropdownUserEmail">arlov.pratama@simpuldiri.id</span>
+            </div>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="profile">Profil Saya</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="privacy">Pengaturan Privasi</button>
+            <button type="button" class="user-dropdown-item" role="menuitem" data-user-action="help">Bantuan</button>
+            <div class="user-dropdown-divider"></div>
+            <a href="index.html" class="user-dropdown-item is-logout" role="menuitem" id="logoutBtn">Keluar</a>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="dashboard.html" class="mobile-nav-link is-active">Dashboard</a>
+        <a href="work.html" class="mobile-nav-link">Work</a>
+        <a href="karier.html" class="mobile-nav-link">Major</a>
+        <a href="tes-minat.html" class="mobile-nav-link">Tes Minat &amp; Bakat</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO BANNER ================= -->
+    <section class="dashboard-hero-section">
+      <div class="container">
+        <div class="dashboard-hero-card">
+          <div class="dashboard-hero-copy">
+            <h1>Sudah siap mengenali potensi dirimu?</h1>
+            <p>
+              Temukan minat, bakat, dan potensi dirimu untuk membantu menentukan arah masa depan
+              dengan asesmen interaktif berstandar profesional.
+            </p>
+            <a href="tes-minat.html" class="btn-hero-white">
+              <span>Mulai Tes Sekarang</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="dashboard-hero-art">
+            <img
+              src="../assets/dashboard-hero.png"
+              alt="Ilustrasi dua mahasiswa tersenyum membawa laptop dan tablet di Simpul Diri ID"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEMUKAN PELUANG MASA DEPAN ================= -->
+    <section class="dashboard-section">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>Temukan Peluang Masa Depan</h2>
+            <p>Jelajahi spektrum profesi modern yang paling banyak dibutuhkan di industri saat ini.</p>
+          </div>
+          <a href="work.html" class="link-arrow">
+            <span>Lihat Semua Karier</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="opportunities-grid">
+          <article class="opp-card opp-pink">
+            <span class="opp-icon icon-pink" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M14.5 4.5 19.5 9.5M4 20l4.5-1 10-10-3.5-3.5-10 10L4 20Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>UI/UX Designer</h3>
+            <p>
+              Merancang pengalaman digital intuitif dan antarmuka produk yang estetis untuk aplikasi mobile dan website masa depan.
+            </p>
+            <button type="button" class="opp-link" data-opp-modal="uiux">
+              <span>Lihat Selengkapnya</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+
+          <article class="opp-card opp-blue">
+            <span class="opp-icon icon-blue" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M4 18h16M6 14l4-4 3 3 5-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <h3>Data Analyst</h3>
+            <p>
+              Mengolah dan membedah data bisnis kompleks untuk menghasilkan visualisasi data dan arahan pengambilan keputusan strategis.
+            </p>
+            <button type="button" class="opp-link" data-opp-modal="data">
+              <span>Lihat Selengkapnya</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+
+          <article class="opp-card opp-green">
+            <span class="opp-icon icon-green" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 3v3m0 12v3M4.2 7.5l2.6 1.5m10.4 6 2.6 1.5M19.8 7.5l-2.6 1.5m-10.4 6-2.6 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Product Manager</h3>
+            <p>
+              Memimpin visi produk teknologi dari tahap ideasi, kolaborasi lintas divisi, hingga peluncuran di pasar secara terukur.
+            </p>
+            <button type="button" class="opp-link" data-opp-modal="pm">
+              <span>Lihat Selengkapnya</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+
+          <article class="opp-card opp-peach">
+            <span class="opp-icon icon-peach" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="6" width="16" height="12" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="9.5" cy="12" r="1.3" fill="currentColor" />
+                <circle cx="14.5" cy="12" r="1.3" fill="currentColor" />
+                <path d="M12 3v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>AI Prompt Engineer</h3>
+            <p>
+              Mengoptimalkan dan menyusun prompt model kecerdasan buatan (LLM) untuk automasi proses cerdas dan integrasi sistem kerja.
+            </p>
+            <button type="button" class="opp-link" data-opp-modal="prompt">
+              <span>Lihat Selengkapnya</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LANGKAH MENUJU KARIER IMPIAN ================= -->
+    <section class="dashboard-section">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>Langkah Menuju Karier Impian</h2>
+            <p>Panduan langkah bertahap untuk menemukan jalur karier yang paling autentik untukmu.</p>
+          </div>
+          <span class="badge-soft-purple">3 Tahap Terarah</span>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-icon step-icon-pink" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M12 3v2m0 14v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-label">LANGKAH 01</span>
+            </div>
+            <h3>Ikuti Asesmen Psikometri</h3>
+            <p>Kenali minat kepribadian, gaya kerja, dan keahlian terpendam melalui tes adaptif cerdas.</p>
+            <a href="tes-minat.html" class="step-link">
+              <span>Mulai Asesmen</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-icon step-icon-blue" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                  <polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="step-label">LANGKAH 02</span>
+            </div>
+            <h3>Eksplorasi Pilihan Studi</h3>
+            <p>Bandingkan prospek karier, kurikulum, dan kampus impian yang selaras dengan profil minatmu.</p>
+            <a href="karier.html" class="step-link">
+              <span>Jelajahi Pilihan</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-icon step-icon-green" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                  <path d="M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="10" cy="7" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M21 20v-2a3.5 3.5 0 0 0-2.5-3.35" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-label">LANGKAH 03</span>
+            </div>
+            <h3>Konsultasi Mentor Profesional</h3>
+            <p>Dapatkan bimbingan 1-on-1 bersama praktisi industri berpengalaman untuk menyusun rencana karier.</p>
+            <button type="button" class="step-link step-link-btn" data-opp-modal="mentor">
+              <span>Jadwalkan Sesi</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2-COLUMN PATHWAY HIGHLIGHT ================= -->
+    <section class="pathway-section">
+      <div class="container">
+        <div class="pathway-grid">
+          <article class="pathway-card pathway-blue">
+            <div class="pathway-top">
+              <div class="pathway-copy">
+                <h3>Temukan Jurusan yang Cocok untukmu</h3>
+                <p>
+                  Temukan jurusan kuliah yang sesuai dengan minat, bakat, dan potensi dirimu dari ratusan
+                  program studi terakreditasi di perguruan tinggi ternama.
+                </p>
+              </div>
+              <span class="pathway-icon icon-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="m12 4 9 4.5-9 4.5-9-4.5L12 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M6 10.5V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <a href="karier.html" class="btn-purple-sm">
+              <span>Jelajahi Jurusan</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9" />
+                <path d="m14.8 9.2-2 4.8-4.8 2 2-4.8 4.8-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="pathway-card pathway-pink">
+            <div class="pathway-top">
+              <div class="pathway-copy">
+                <h3>Temukan Pekerjaan yang Cocok untukmu</h3>
+                <p>
+                  Jelajahi berbagai profesi dan bidang karier yang sesuai dengan karakteristik serta potensi
+                  dirimu lengkap dengan keahlian esensial.
+                </p>
+              </div>
+              <span class="pathway-icon icon-pink" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 17 10 11l4 4 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M16 8h4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <a href="work.html" class="btn-purple-sm">
+              <span>Jelajahi Pekerjaan</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2c3.5 1.8 5.5 5 5.5 9.2L15 14H9l-2.5-2.8C6.5 7 8.5 3.8 12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M10 14v4l2 2 2-2v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <a href="dashboard.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8.25" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+            <circle cx="12" cy="15.75" r="3.5" stroke="#FFFFFF" stroke-width="2.2" />
+          </svg>
+        </span>
+        <span class="brand-name">SimpulDiri.id</span>
+      </a>
+      <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal-backdrop" id="appModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
+      <div class="modal-header">
+        <div class="modal-header-main">
+          <span class="modal-icon-orange" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+              <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div>
+            <span class="modal-badge" id="appModalBadge">Informasi</span>
+            <h3 id="appModalTitle">Detail</h3>
+          </div>
+        </div>
+        <button type="button" class="modal-close-btn" id="appModalClose" aria-label="Tutup modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="appModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline-sm" id="appModalDismiss">Tutup</button>
+        <a href="work.html" class="btn-primary-sm" id="appModalCta">Lanjutkan</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>
