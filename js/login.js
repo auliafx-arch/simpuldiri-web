@@ -89,11 +89,11 @@
             .replace(/\b\w/g, function (c) {
               return c.toUpperCase();
             })
-        : 'Arlov Pratama';
+        : 'Jennie';
 
       const userProfile = {
-        name: existing.name || fallbackName || 'Arlov Pratama',
-        email: emailValue || existing.email || 'arlov.pratama@simpuldiri.id',
+        name: existing.name || fallbackName || 'Jennie',
+        email: emailValue || existing.email || 'jennie@gmail.com',
         kelas: existing.kelas || 'XII RPL',
         kota: existing.kota || 'Bandung'
       };
@@ -106,7 +106,7 @@
 
   if (googleLoginBtn) {
     googleLoginBtn.addEventListener('click', function () {
-      saveSessionAndRedirect('arlov.pratama@gmail.com');
+      saveSessionAndRedirect('jennie@gmail.com');
     });
   }
 

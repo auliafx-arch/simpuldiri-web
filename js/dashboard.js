@@ -2,7 +2,7 @@
   'use strict';
 
   function initUserProfile() {
-    let user = { name: 'Arlov Pratama', email: 'arlov.pratama@simpuldiri.id' };
+    let user = { name: 'Jennie', email: 'jennie@gmail.com' };
     try {
       const saved = JSON.parse(localStorage.getItem('simpuldiri_user') || 'null');
       if (saved && saved.name) {
@@ -25,7 +25,7 @@
     const dropNameEl = document.getElementById('dropdownUserName');
     const dropEmailEl = document.getElementById('dropdownUserEmail');
 
-    if (avatarEl) avatarEl.textContent = initials || 'AP';
+    if (avatarEl) avatarEl.textContent = initials || 'J';
     if (nameEl) nameEl.textContent = user.name;
     if (dropNameEl) dropNameEl.textContent = user.name;
     if (dropEmailEl) dropEmailEl.textContent = user.email;

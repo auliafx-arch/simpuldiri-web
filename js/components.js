@@ -4,8 +4,8 @@
   var STORAGE_USER_KEY = 'simpuldiri_user';
 
   var DEFAULT_USER = {
-    name: 'Arlov Pratama',
-    email: 'arlov.pratama@simpuldiri.id',
+    name: 'Jennie',
+    email: 'jennie@gmail.com',
     kelas: 'XII RPL',
     kota: 'Bandung'
   };
@@ -33,14 +33,14 @@
 
   function getInitials(name) {
     return (
-      String(name || 'AP')
+      String(name || 'J')
         .trim()
         .split(/\s+/)
         .slice(0, 2)
         .map(function (p) {
           return p.charAt(0).toUpperCase();
         })
-        .join('') || 'AP'
+        .join('') || 'J'
     );
   }
 
@@ -429,9 +429,9 @@
       '</div>' +
       '<div class="modal-body">' +
       '<div class="sd-profile-avatar-row">' +
-      '<span class="sd-avatar sd-avatar-lg" id="sdProfileAvatar">AP</span>' +
+      '<span class="sd-avatar sd-avatar-lg" id="sdProfileAvatar">J</span>' +
       '<div class="sd-profile-avatar-meta">' +
-      '<strong id="sdProfileDisplayName">Arlov Pratama</strong>' +
+      '<strong id="sdProfileDisplayName">Jennie</strong>' +
       '<span id="sdProfileDisplaySub">XII RPL • Bandung</span>' +
       '</div>' +
       '</div>' +

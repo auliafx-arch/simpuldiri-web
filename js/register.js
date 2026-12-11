@@ -79,8 +79,8 @@
       localStorage.setItem(
         'simpuldiri_user',
         JSON.stringify({
-          name: nameValue || 'Arlov Pratama',
-          email: emailValue || 'arlov.pratama@simpuldiri.id',
+          name: nameValue || 'Jennie',
+          email: emailValue || 'jennie@gmail.com',
           kelas: 'XII RPL',
           kota: 'Bandung'
         })
@@ -93,7 +93,7 @@
 
   if (googleRegisterBtn) {
     googleRegisterBtn.addEventListener('click', function () {
-      saveUserAndRedirect('Arlov Pratama', 'arlov.pratama@gmail.com');
+      saveUserAndRedirect('Jennie', 'jennie@gmail.com');
     });
   }
 
