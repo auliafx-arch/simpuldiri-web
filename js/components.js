@@ -21,14 +21,14 @@
           kota: saved.kota || DEFAULT_USER.kota
         };
       }
-    } catch (e) {}
+    } catch (e) { }
     return Object.assign({}, DEFAULT_USER);
   }
 
   function saveUser(user) {
     try {
       localStorage.setItem(STORAGE_USER_KEY, JSON.stringify(user));
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function getInitials(name) {
@@ -100,7 +100,7 @@
       logoutBtn.addEventListener('click', function () {
         try {
           localStorage.removeItem(STORAGE_USER_KEY);
-        } catch (e) {}
+        } catch (e) { }
       });
     }
   }
@@ -385,11 +385,11 @@
     var bodyHtml =
       (data && data.body) ||
       '<p>Pilih topik diskusi bersama praktisi industri untuk membahas hasil tes minat bakat, pemilihan jurusan kuliah, atau persiapan karier. Sesi konsultasi ini dibuka untuk publik sesuai ketersediaan jadwal mentor.</p>' +
-        '<div class="modal-info-box" style="background:#F8FAFC;border-radius:14px;padding:16px 18px;">' +
-        '<div style="display:flex;flex-direction:column;gap:8px;font-size:13.5px;color:#334155;">' +
-        '<div>Link Jadwal Konsultasi: <span style="color: #7C3AED; font-weight: 600;">docs.google.com/spreadsheets/jadwal-konsultasi-simpuldiri</span></div>' +
-        '</div>' +
-        '</div>';
+      '<div class="modal-info-box" style="background:#F8FAFC;border-radius:14px;padding:16px 18px;">' +
+      '<div style="display:flex;flex-direction:column;gap:8px;font-size:13.5px;color:#334155;">' +
+      '<div>Link Jadwal Konsultasi: <span style="color: #7C3AED; font-weight: 600;">jadwal.konsultasi.simpuldiri.id</span></div>' +
+      '</div>' +
+      '</div>';
     var ctaText = (data && data.ctaText) || 'Ikuti Tes Minat Terlebih Dahulu';
     var ctaHref = (data && data.ctaHref) || 'tes-minat.html';
 

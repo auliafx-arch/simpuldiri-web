@@ -433,6 +433,8 @@
 }
 
 .modal-footer .btn-outline-sm,
+.modal-btn-row .btn-outline-sm,
+.modal-btn-row button:first-child,
 .sd-btn-outline {
   background-color: #ffffff !important;
   border: 1px solid #e2e8f0 !important;
@@ -450,6 +452,8 @@
 }
 
 .modal-footer .btn-outline-sm:hover,
+.modal-btn-row .btn-outline-sm:hover,
+.modal-btn-row button:first-child:hover,
 .sd-btn-outline:hover {
   background-color: #f8fafc !important;
   border-color: #cbd5e1 !important;
