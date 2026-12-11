@@ -230,7 +230,7 @@
       abbr: 'ITB',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/itb.jpg',
+      image: '../assets/itb.jpeg',
       profileDesc:
         'Pelopor pendidikan tinggi teknik, sains, seni rupa, dan bisnis di Indonesia dengan jaringan riset industri serta inkubasi startup teknologi yang matang.',
       logoSvg:
@@ -251,7 +251,7 @@
       abbr: 'UGM',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/ugm.jpg',
+      image: '../assets/ugm.jpeg',
       profileDesc:
         'Kampus kerakyatan dan riset bertaraf internasional dengan keunggulan pada ilmu komputer, psikologi, komunikasi sosial, serta kepemimpinan bisnis.',
       logoSvg:

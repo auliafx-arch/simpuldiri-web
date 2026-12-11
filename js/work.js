@@ -330,7 +330,7 @@
       abbr: 'BCA',
       bg: '#005baa',
       color: '#ffffff',
-      image: '../assets/bca.jpg',
+      image: '../assets/bca.jpeg',
       companyDesc:
         'Institusi perbankan swasta terkemuka dengan ekosistem transaksi digital modern, membuka program pelatihan intensif bagi lulusan teknologi, desain, dan bisnis.',
       logoSvg:
@@ -368,7 +368,7 @@
       abbr: 'PTM',
       bg: '#ffffff',
       color: '#059669',
-      image: '../assets/pertamina.jpg',
+      image: '../assets/pertamina.jpeg',
       companyDesc:
         'Perusahaan energi nasional yang tengah bertransformasi menuju energi baru terbarukan, dekarbonisasi industri, dan teknologi keberlanjutan.',
       logoSvg:
@@ -387,7 +387,7 @@
       abbr: 'TKP',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/tokopedia.jpg',
+      image: '../assets/tokopedia.jpeg',
       companyDesc:
         'Perusahaan teknologi perdagangan digital yang memberdayakan jutaan UMKM di Indonesia melalui rekayasa perangkat lunak, analitik data, dan inovasi produk.',
       logoSvg:
@@ -406,7 +406,7 @@
       abbr: 'GJK',
       bg: '#ffffff',
       color: '#ffffff',
-      image: '../assets/gojek.jpg',
+      image: '../assets/gojek.jpeg',
       companyDesc:
         'Platform teknologi on-demand terdepan di Asia Tenggara yang menggabungkan rekayasa sistem skala tinggi, machine learning, dan desain produk yang berdampak sosial.',
       logoSvg:
