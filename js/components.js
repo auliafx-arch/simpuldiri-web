@@ -341,7 +341,7 @@
       career.title,
       bodyHtml,
       'Lihat Jurusan Terkait',
-      'karier.html',
+      'major.html',
       career.badge || 'Detail Karier'
     );
   }
