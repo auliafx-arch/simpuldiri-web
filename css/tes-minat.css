@@ -516,11 +516,25 @@ button {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background-color: #f5f2ff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 16px;
+}
+
+.impact-icon.icon-purple {
+  background-color: #f3effc;
+  color: #7054d8;
+}
+
+.impact-icon.icon-blue {
+  background-color: #eef5ff;
+  color: #3b82f6;
+}
+
+.impact-icon.icon-green {
+  background-color: #ecfdf5;
+  color: #10b981;
 }
 
 .impact-card h3 {
