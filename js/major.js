@@ -5,7 +5,7 @@
   try {
     const saved = JSON.parse(localStorage.getItem('simpuldiri_user') || 'null');
     if (saved && saved.name) activeUser = saved;
-  } catch (e) {}
+  } catch (e) { }
 
   const initials = activeUser.name
     .trim()
@@ -207,13 +207,13 @@
       prodiCount: '64 Program Studi Sarjana',
       faculties: '14 Fakultas Unggulan • Akreditasi Unggul',
       abbr: 'UI',
-      bg: '#fef9c3',
-      color: '#a16207',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-sistem-informasi.png',
       profileDesc:
         'Universitas riset terkemuka dengan ekosistem multidisiplin yang kuat di bidang teknologi informasi, psikologi, komunikasi, dan manajemen bisnis.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#fde047" stroke="#a16207" stroke-width="1.8"/><path d="M16 7c-3 2.5-5 5.5-5 9a5 5 0 0 0 10 0c0-3.5-2-6.5-5-9Z" fill="#a16207" opacity="0.22"/><path d="M16 8v15M11 13c2 1.2 8 1.2 10 0M12 18c2 1 6 1 8 0" stroke="#854d0e" stroke-width="1.6" stroke-linecap="round"/></svg>',
+        '<img src="../assets/logo-ui.png" alt="Logo UI" style="width: 55px; height: 55px; object-fit: contain;" />',
       highlights: [
         'Ilmu Komputer (Fasilkom UI)',
         'Sistem Informasi (Fasilkom UI)',
@@ -228,13 +228,13 @@
       prodiCount: '52 Program Studi Sarjana',
       faculties: '12 Fakultas & Sekolah • Akreditasi Unggul',
       abbr: 'ITB',
-      bg: '#e0f2fe',
-      color: '#0369a1',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-informatika.png',
       profileDesc:
         'Pelopor pendidikan tinggi teknik, sains, seni rupa, dan bisnis di Indonesia dengan jaringan riset industri serta inkubasi startup teknologi yang matang.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#bae6fd" stroke="#0369a1" stroke-width="1.8"/><path d="M16 8l6 4v7c0 3.5-2.6 5.8-6 7-3.4-1.2-6-3.5-6-7v-7l6-4Z" fill="#0284c7" opacity="0.22" stroke="#0369a1" stroke-width="1.5"/><path d="M13 15h6M16 12v8" stroke="#0369a1" stroke-width="1.7" stroke-linecap="round"/></svg>',
+        '<img src="../assets/logo-itb.png" alt="Logo ITB" style="width: 55px; height: 55px; object-fit: contain;" />',
       highlights: [
         'Teknik Informatika (STEI-K)',
         'Desain Komunikasi Visual (FSRD)',
@@ -249,13 +249,13 @@
       prodiCount: '71 Program Studi Sarjana',
       faculties: '18 Fakultas • Akreditasi Unggul',
       abbr: 'UGM',
-      bg: '#fef3c7',
-      color: '#92400e',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-psikologi.png',
       profileDesc:
         'Kampus kerakyatan dan riset bertaraf internasional dengan keunggulan pada ilmu komputer, psikologi, komunikasi sosial, serta kepemimpinan bisnis.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/><circle cx="16" cy="16" r="5" stroke="#92400e" stroke-width="1.6"/><path d="M16 7v3M16 22v3M7 16h3M22 16h3M9.8 9.8l2.1 2.1M20.1 20.1l2.1 2.1M22.2 9.8l-2.1 2.1M11.9 20.1l-2.1 2.1" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/></svg>',
+        '<img src="../assets/logo-ugm.png" alt="Logo UGM" style="width: 55px; height: 55px; object-fit: contain;" />',
       highlights: [
         'Ilmu Komputer (FMIPA UGM)',
         'Psikologi (FPsi UGM)',
@@ -270,13 +270,13 @@
       prodiCount: '78 Program Studi Sarjana',
       faculties: '16 Fakultas • Akreditasi Unggul',
       abbr: 'UB',
-      bg: '#ede9fe',
-      color: '#5b21b6',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-komunikasi.png',
       profileDesc:
         'Perguruan tinggi unggulan di Jawa Timur yang dikenal dengan Fakultas Ilmu Komputer (FILKOM) yang progresif serta ekosistem kewirausahaan mahasiswa.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#ddd6fe" stroke="#5b21b6" stroke-width="1.8"/><path d="M10 11h12l-1.5 9.5L16 23l-4.5-2.5L10 11Z" fill="#7c3aed" opacity="0.2" stroke="#5b21b6" stroke-width="1.5"/><path d="M13 15h6M16 12v7" stroke="#5b21b6" stroke-width="1.6" stroke-linecap="round"/></svg>',
+        '<img src="../assets/logo-ub.png" alt="Logo UB" style="width: 52px; height: 52px; object-fit: contain;" />',
       highlights: [
         'Teknik Informatika (FILKOM UB)',
         'Sistem Informasi (FILKOM UB)',
@@ -291,13 +291,13 @@
       prodiCount: '45 Program Studi Sarjana',
       faculties: '15 Fakultas • Akreditasi Unggul',
       abbr: 'UA',
-      bg: '#dbeafe',
-      color: '#1e40af',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-biomedis.png',
       profileDesc:
         'Pusat unggulan riset kesehatan, rekayasa biomedis, sistem informasi, dan ilmu sosial-humaniora dengan kolaborasi rumah sakit pendidikan berstandar global.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.8"/><path d="M11 19c1.5-4 8.5-4 10 0M16 9v13M13 13l3-4 3 4" stroke="#1e40af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+        '<img src="../assets/logo-unair.png" alt="Logo UNAIR" style="width: 55px; height: 55px; object-fit: contain;" />',
       highlights: [
         'Teknik Biomedis (FST UNAIR)',
         'Sistem Informasi (FST UNAIR)',
@@ -312,13 +312,13 @@
       prodiCount: '41 Program Studi Sarjana',
       faculties: '7 Fakultas • Akreditasi Unggul',
       abbr: 'ITS',
-      bg: '#e0ecff',
-      color: '#1d4ed8',
+      bg: '#ffffff',
+      color: '#ffffff',
       image: '../assets/karier-dkv.png',
       profileDesc:
         'Institut teknologi maritim, rekayasa, komputasi, dan desain produk digital terdepan yang melahirkan talenta rekayasa industri dan teknologi kreatif.',
       logoSvg:
-        '<svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#c7d2fe" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="16" cy="16" r="6" stroke="#1d4ed8" stroke-width="1.7" stroke-dasharray="3 2"/><circle cx="16" cy="16" r="2.2" fill="#1d4ed8"/></svg>',
+        '<img src="../assets/logo-its.png" alt="Logo ITS" style="width: 55px; height: 55px; object-fit: contain;" />',
       highlights: [
         'Teknik Informatika (FTEIC ITS)',
         'Sistem Informasi (FTEIC ITS)',
