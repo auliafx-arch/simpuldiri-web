@@ -1,7 +1,6 @@
 (function () {
   'use strict';
 
-  // Sync user menu
   let activeUser = { name: 'Arlov Pratama', email: 'arlov.pratama@simpuldiri.id' };
   try {
     const saved = JSON.parse(localStorage.getItem('simpuldiri_user') || 'null');
@@ -54,7 +53,6 @@
     });
   }
 
-  // Career Data
   const CAREERS = [
     {
       id: 'uxui',
@@ -422,7 +420,6 @@
     }
   ];
 
-  // State
   let activeCategory = 'all';
   let searchQuery = '';
   let sortMode = 'popular';
@@ -584,7 +581,6 @@
         .join('');
     }
 
-    // Database items: when filtering/searching, show across all careers if needed, or database items + matched items
     const isFiltering = activeCategory !== 'all' || searchQuery.trim() !== '';
     let dbPool = isFiltering
       ? CAREERS.filter(matchesFilter)
@@ -689,7 +685,6 @@
     }
   }
 
-  // Filter & Search Listeners
   if (searchInput) {
     searchInput.addEventListener('input', function () {
       searchQuery = searchInput.value;
@@ -745,135 +740,6 @@
     });
   }
 
-  // Modal handling
-  const modal = document.getElementById('workModal');
-  const modalBadge = document.getElementById('workModalBadge');
-  const modalTitle = document.getElementById('workModalTitle');
-  const modalBody = document.getElementById('workModalBody');
-  const modalCta = document.getElementById('workModalCta');
-  const modalClose = document.getElementById('workModalClose');
-  const modalDismiss = document.getElementById('workModalDismiss');
-
-  function openCareerModal(career) {
-    if (!modal || !career) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (dialog) dialog.classList.remove('is-split-modal');
-
-    const splitWrap = document.getElementById('workSplitWrap');
-    if (splitWrap) splitWrap.remove();
-    modal.querySelector('.modal-header').hidden = false;
-    modalBody.hidden = false;
-    modal.querySelector('.modal-footer').hidden = false;
-
-    modalTitle.textContent = career.title;
-    modalBody.innerHTML =
-      '<p>' +
-      career.desc +
-      '</p>' +
-      '<div class="modal-box"><strong>Kompetensi &amp; Keahlian Inti:</strong><ul>' +
-      career.skills
-        .map(function (s) {
-          return '<li>' + s + '</li>';
-        })
-        .join('') +
-      '</ul></div>' +
-      '<div class="modal-chips">' +
-      '<span class="modal-chip">Estimasi Gaji: ' +
-      career.salary +
-      '</span>' +
-      '<span class="modal-chip">Kualifikasi: ' +
-      career.edu +
-      '</span>' +
-      '<span class="modal-chip">Jurusan Terkait: ' +
-      career.majors +
-      '</span>' +
-      '</div>';
-    modalCta.textContent = 'Lihat Jurusan Terkait';
-    modalCta.setAttribute('href', 'karier.html');
-    modal.removeAttribute('hidden');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function openCompanyModal(company) {
-    if (!modal || !company) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (!dialog) return;
-    dialog.classList.add('is-split-modal');
-
-    modal.querySelector('.modal-header').hidden = true;
-    modalBody.hidden = true;
-    modal.querySelector('.modal-footer').hidden = true;
-
-    const existingSplit = document.getElementById('workSplitWrap');
-    if (existingSplit) existingSplit.remove();
-
-    const splitEl = document.createElement('div');
-    splitEl.id = 'workSplitWrap';
-    splitEl.className = 'am-split-layout';
-    splitEl.innerHTML =
-      '<div class="am-split-media">' +
-      '<img src="' +
-      company.image +
-      '" alt="Suasana kerja di ' +
-      company.name +
-      '" />' +
-      '</div>' +
-      '<div class="am-split-content">' +
-      '<div class="modal-header">' +
-      '<h3>' +
-      company.name +
-      '</h3>' +
-      '<button type="button" class="modal-close-btn" id="companySplitCloseBtn" aria-label="Tutup modal">' +
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
-      '</button>' +
-      '</div>' +
-      '<div class="modal-body">' +
-      '<p style="margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.6;">' +
-      'Sektor: <strong>' +
-      company.sector +
-      '</strong>. ' +
-      company.companyDesc +
-      '</p>' +
-      '<div class="modal-box"><strong>Posisi yang Kini Dibuka:</strong><ul>' +
-      company.roles
-        .map(function (r) {
-          return '<li>' + r + '</li>';
-        })
-        .join('') +
-      '</ul></div>' +
-      '<p class="am-split-info-link">Info selengkapnya: <span>' +
-      company.careerUrl +
-      '</span></p>' +
-      '</div>' +
-      '<div class="modal-footer">' +
-      '<button type="button" class="btn-outline-sm" id="companySplitDismissBtn">Tutup</button>' +
-      '</div>' +
-      '</div>';
-
-    dialog.appendChild(splitEl);
-    document.getElementById('companySplitCloseBtn').addEventListener('click', closeModal);
-    document.getElementById('companySplitDismissBtn').addEventListener('click', closeModal);
-
-    modal.removeAttribute('hidden');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal() {
-    if (!modal) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (dialog) dialog.classList.remove('is-split-modal');
-    const splitWrap = document.getElementById('workSplitWrap');
-    if (splitWrap) splitWrap.remove();
-    modal.querySelector('.modal-header').hidden = false;
-    modalBody.hidden = false;
-    modal.querySelector('.modal-footer').hidden = false;
-    modal.setAttribute('hidden', '');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-  }
-
   document.addEventListener('click', function (e) {
     const careerBtn = e.target.closest('[data-career-id]');
     if (careerBtn) {
@@ -881,45 +747,17 @@
       const found = CAREERS.find(function (c) {
         return c.id === id;
       });
-      if (found) openCareerModal(found);
+      if (found && window.SimpulDiriModal) window.SimpulDiriModal.openWorkModal(found);
       return;
     }
 
     const companyBtn = e.target.closest('[data-company-idx]');
     if (companyBtn) {
       const idx = Number(companyBtn.getAttribute('data-company-idx'));
-      if (COMPANIES[idx]) openCompanyModal(COMPANIES[idx]);
+      if (COMPANIES[idx] && window.SimpulDiriModal) {
+        window.SimpulDiriModal.openCompanyModal(COMPANIES[idx]);
+      }
     }
-  });
-
-  document.querySelectorAll('[data-user-action]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      const action = btn.getAttribute('data-user-action');
-      if (userDropdown) userDropdown.setAttribute('hidden', '');
-      if (userMenuBtn) userMenuBtn.setAttribute('aria-expanded', 'false');
-      modalBadge.textContent = action === 'profile' ? 'Profil Pengguna' : 'Informasi Akun';
-      modalTitle.textContent = activeUser.name;
-      modalBody.innerHTML =
-        '<p>Email terdaftar: <strong>' +
-        activeUser.email +
-        '</strong></p><div class="modal-box">Gunakan halaman Work untuk menelusuri profesi yang cocok dengan hasil asesmen RIASEC-mu.</div>';
-      modalCta.textContent = 'Ikuti Tes Minat';
-      modalCta.setAttribute('href', 'tes-minat.html');
-      modal.removeAttribute('hidden');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-    });
-  });
-
-  if (modalClose) modalClose.addEventListener('click', closeModal);
-  if (modalDismiss) modalDismiss.addEventListener('click', closeModal);
-  if (modal) {
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) closeModal();
-    });
-  }
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && modal && !modal.hasAttribute('hidden')) closeModal();
   });
 
   renderCompanies();

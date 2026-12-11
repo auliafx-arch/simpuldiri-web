@@ -10,7 +10,6 @@
   const forgotPasswordBtn = document.getElementById('forgotPasswordBtn');
   const googleLoginBtn = document.getElementById('googleLoginBtn');
 
-  // Toggle visibility for password inputs
   document.querySelectorAll('[data-toggle-target]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       const targetId = btn.getAttribute('data-toggle-target');
@@ -100,7 +99,7 @@
       };
       localStorage.setItem('simpuldiri_user', JSON.stringify(userProfile));
     } catch (e) {
-      // Ignore storage failures in restricted contexts
+
     }
     window.location.href = 'dashboard.html';
   }

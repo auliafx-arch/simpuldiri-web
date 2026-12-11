@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../css/components.css" />
 </head>
 <body>
-  <!-- ================= NAVBAR INTERNAL ================= -->
+
   <header class="app-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
@@ -73,7 +73,7 @@
 
   <main class="quiz-main">
     <div class="container quiz-container">
-      <!-- ================= ASSESSMENT HEADER & PROGRESS ================= -->
+
       <section class="quiz-card assessment-header-card" id="assessmentHeaderCard">
         <div class="assessment-top-row">
           <div class="assessment-title-wrap">
@@ -127,7 +127,6 @@
         </div>
       </section>
 
-      <!-- ================= STEP INDICATOR & NUMBER GRID ================= -->
       <section class="quiz-card nav-grid-card" id="navGridCard">
         <div class="step-indicator-row" id="stepIndicatorRow">
           <div class="step-item is-active" data-step-group="0">
@@ -175,7 +174,6 @@
         <div class="question-num-grid" id="questionNumGrid"></div>
       </section>
 
-      <!-- ================= ACTIVE QUESTION CARD ================= -->
       <section class="quiz-card question-card" id="questionCard">
         <div class="question-top-row">
           <span class="question-eyebrow" id="questionEyebrow">
@@ -205,7 +203,6 @@
         </div>
       </section>
 
-      <!-- ================= TIPS FOOTER ================= -->
       <section class="tips-card" id="tipsCard">
         <span class="tips-icon" aria-hidden="true">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
@@ -221,10 +218,9 @@
         </div>
       </section>
 
-      <!-- ================= RESULT SUMMARY (SHOWN ON COMPLETION) ================= -->
       <section class="result-summary-card" id="resultSummarySection" hidden>
-        <div id="resultEmptyState" class="am-error-card" hidden>
-          <span class="am-error-card-icon" aria-hidden="true">
+        <div id="resultEmptyState" class="sd-error-card" hidden>
+          <span class="sd-error-card-icon" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
               <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
               <path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
@@ -232,7 +228,7 @@
           </span>
           <h4>Tes Belum Diisi</h4>
           <p>Kamu belum menjawab pertanyaan asesmen apa pun. Silakan isi pertanyaan terlebih dahulu agar kami dapat memetakan kecenderungan minat dan rekomendasi jurusan serta kariermu.</p>
-          <button type="button" class="am-btn-cta" id="emptyResumeTestBtn">
+          <button type="button" class="sd-btn-cta" id="emptyResumeTestBtn">
             <span>Mulai Isi Tes</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -297,7 +293,6 @@
     </div>
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer class="app-footer">
     <div class="container footer-inner">
       <a href="dashboard.html" class="brand-logo">
@@ -312,47 +307,6 @@
       <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
     </div>
   </footer>
-
-  <!-- ================= CONFIRMATION MODAL (ArahMasa/Modal.png) ================= -->
-  <div class="modal-backdrop" id="confirmModal" hidden aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
-      <div class="modal-header-clean">
-        <div class="modal-title-row">
-          <span class="modal-icon-circle" id="confirmModalIcon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
-            </svg>
-          </span>
-          <h3 id="confirmModalTitle">Selesaikan assessment?</h3>
-        </div>
-        <button type="button" class="modal-close-btn" id="confirmModalClose" aria-label="Tutup modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body-clean">
-        <p id="confirmModalDesc"></p>
-        <div class="modal-note-box">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
-            <path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-          <span id="confirmModalNote"></span>
-        </div>
-        <div class="modal-btn-row">
-          <button type="button" class="btn-outline-lg" id="confirmSecondaryBtn">Periksa Lagi</button>
-          <button type="button" class="btn-amber-cta" id="confirmPrimaryBtn">
-            <span id="confirmPrimaryLabel">Ya, Selesaikan</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <script src="../js/components.js"></script>
   <script src="../js/soal-tes.js"></script>

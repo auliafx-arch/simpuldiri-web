@@ -1,7 +1,6 @@
 (function () {
   'use strict';
 
-  // User profile sync
   let activeUser = { name: 'Arlov Pratama', email: 'arlov.pratama@simpuldiri.id' };
   try {
     const saved = JSON.parse(localStorage.getItem('simpuldiri_user') || 'null');
@@ -29,7 +28,6 @@
   if (dropEmailEl) dropEmailEl.textContent = activeUser.email;
   if (ownerLabelEl) ownerLabelEl.textContent = activeUser.name;
 
-  // Dropdown & mobile drawer
   const userMenuWrap = document.getElementById('userMenuWrap');
   const userMenuBtn = document.getElementById('userMenuBtn');
   const userDropdown = document.getElementById('userDropdown');
@@ -58,7 +56,6 @@
     });
   }
 
-  // Majors Data
   const MAJORS = [
     {
       id: 'informatika',
@@ -535,129 +532,6 @@
   if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetFilters);
   if (showAllMajorsBtn) showAllMajorsBtn.addEventListener('click', resetFilters);
 
-  // Modal
-  const modal = document.getElementById('majorModal');
-  const modalBadge = document.getElementById('majorModalBadge');
-  const modalTitle = document.getElementById('majorModalTitle');
-  const modalBody = document.getElementById('majorModalBody');
-  const modalCta = document.getElementById('majorModalCta');
-  const modalClose = document.getElementById('majorModalClose');
-  const modalDismiss = document.getElementById('majorModalDismiss');
-
-  function openMajorModal(major) {
-    if (!modal || !major) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (dialog) dialog.classList.remove('is-split-modal');
-
-    const splitWrap = document.getElementById('majorSplitWrap');
-    if (splitWrap) splitWrap.remove();
-    modal.querySelector('.modal-header').hidden = false;
-    modalBody.hidden = false;
-    modal.querySelector('.modal-footer').hidden = false;
-
-    modalTitle.textContent = major.title;
-    modalBody.innerHTML =
-      '<p>' +
-      (major.fullDesc || major.desc) +
-      '</p>' +
-      '<div class="modal-box"><strong>Silabus &amp; Mata Kuliah Inti:</strong><ul>' +
-      major.syllabus
-        .map(function (s) {
-          return '<li>' + s + '</li>';
-        })
-        .join('') +
-      '</ul></div>' +
-      '<div class="modal-chips">' +
-      '<span class="modal-chip">Kampus Unggulan: ' +
-      major.campuses +
-      '</span>' +
-      '<span class="modal-chip">Prospek Karier: ' +
-      major.careers +
-      '</span>' +
-      '</div>';
-    modalCta.textContent = 'Lihat Prospek Karier di Work';
-    modalCta.setAttribute('href', 'work.html');
-    modal.removeAttribute('hidden');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function openUniModal(uni) {
-    if (!modal || !uni) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (!dialog) return;
-    dialog.classList.add('is-split-modal');
-
-    modal.querySelector('.modal-header').hidden = true;
-    modalBody.hidden = true;
-    modal.querySelector('.modal-footer').hidden = true;
-
-    const existingSplit = document.getElementById('majorSplitWrap');
-    if (existingSplit) existingSplit.remove();
-
-    const splitEl = document.createElement('div');
-    splitEl.id = 'majorSplitWrap';
-    splitEl.className = 'am-split-layout';
-    splitEl.innerHTML =
-      '<div class="am-split-media">' +
-      '<img src="' +
-      uni.image +
-      '" alt="Kampus ' +
-      uni.name +
-      '" />' +
-      '</div>' +
-      '<div class="am-split-content">' +
-      '<div class="modal-header">' +
-      '<h3>' +
-      uni.name +
-      '</h3>' +
-      '<button type="button" class="modal-close-btn" id="uniSplitCloseBtn" aria-label="Tutup modal">' +
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
-      '</button>' +
-      '</div>' +
-      '<div class="modal-body">' +
-      '<p style="margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.6;">' +
-      uni.profileDesc +
-      '</p>' +
-      '<div class="modal-box"><strong>Program Studi Rekomendasi SimpulDiri:</strong><ul>' +
-      uni.highlights
-        .map(function (h) {
-          return '<li>' + h + '</li>';
-        })
-        .join('') +
-      '</ul></div>' +
-      '<p class="am-split-info-link">Info selengkapnya: <span>' +
-      uni.website +
-      '</span></p>' +
-      '</div>' +
-      '<div class="modal-footer">' +
-      '<button type="button" class="btn-outline-sm" id="uniSplitDismissBtn">Tutup</button>' +
-      '</div>' +
-      '</div>';
-
-    dialog.appendChild(splitEl);
-    document.getElementById('uniSplitCloseBtn').addEventListener('click', closeModal);
-    document.getElementById('uniSplitDismissBtn').addEventListener('click', closeModal);
-
-    modal.removeAttribute('hidden');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal() {
-    if (!modal) return;
-    const dialog = modal.querySelector('.modal-dialog');
-    if (dialog) dialog.classList.remove('is-split-modal');
-    const splitWrap = document.getElementById('majorSplitWrap');
-    if (splitWrap) splitWrap.remove();
-    modal.querySelector('.modal-header').hidden = false;
-    modalBody.hidden = false;
-    modal.querySelector('.modal-footer').hidden = false;
-    modal.setAttribute('hidden', '');
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-  }
-
   document.addEventListener('click', function (e) {
     const majorBtn = e.target.closest('[data-major-id]');
     if (majorBtn) {
@@ -665,44 +539,17 @@
       const found = MAJORS.find(function (m) {
         return m.id === id;
       });
-      if (found) openMajorModal(found);
+      if (found && window.SimpulDiriModal) window.SimpulDiriModal.openMajorModal(found);
       return;
     }
 
     const uniBtn = e.target.closest('[data-uni-idx]');
     if (uniBtn) {
       const idx = Number(uniBtn.getAttribute('data-uni-idx'));
-      if (UNIVERSITIES[idx]) openUniModal(UNIVERSITIES[idx]);
+      if (UNIVERSITIES[idx] && window.SimpulDiriModal) {
+        window.SimpulDiriModal.openUniversityModal(UNIVERSITIES[idx]);
+      }
     }
-  });
-
-  document.querySelectorAll('[data-user-action]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      if (userDropdown) userDropdown.setAttribute('hidden', '');
-      if (userMenuBtn) userMenuBtn.setAttribute('aria-expanded', 'false');
-      modalBadge.textContent = 'Profil Pengguna';
-      modalTitle.textContent = activeUser.name;
-      modalBody.innerHTML =
-        '<p>Email: <strong>' +
-        activeUser.email +
-        '</strong></p><div class="modal-box">Rekomendasi jurusan di halaman ini diselaraskan dengan klaster minat RIASEC kamu.</div>';
-      modalCta.textContent = 'Perbarui Tes Minat';
-      modalCta.setAttribute('href', 'tes-minat.html');
-      modal.removeAttribute('hidden');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-    });
-  });
-
-  if (modalClose) modalClose.addEventListener('click', closeModal);
-  if (modalDismiss) modalDismiss.addEventListener('click', closeModal);
-  if (modal) {
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) closeModal();
-    });
-  }
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && modal && !modal.hasAttribute('hidden')) closeModal();
   });
 
   renderMajors();

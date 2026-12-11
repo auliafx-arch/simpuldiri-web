@@ -88,7 +88,6 @@ button {
   padding-inline: clamp(20px, 3vw, 48px);
 }
 
-/* ================= BUTTONS ================= */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -155,7 +154,6 @@ button {
   width: 100%;
 }
 
-/* ================= HEADER / NAVBAR ================= */
 .site-header {
   position: sticky;
   top: 0;
@@ -291,7 +289,6 @@ button {
   margin-top: 8px;
 }
 
-/* ================= HERO SECTION ================= */
 .hero-section {
   padding-top: 12px;
 }
@@ -395,7 +392,6 @@ button {
   color: var(--text-muted);
 }
 
-/* ================= QUICK STEP STRIP ================= */
 .quick-strip-section {
   padding: 48px 0 36px;
 }
@@ -445,7 +441,6 @@ button {
   color: var(--text-muted);
 }
 
-/* ================= FEATURE SECTIONS ================= */
 .feature-section {
   padding: 52px 0;
 }
@@ -477,7 +472,6 @@ button {
   color: var(--text-muted);
 }
 
-/* ================= 01 / STEPS CARDS ================= */
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -575,7 +569,6 @@ button {
   gap: 9px;
 }
 
-/* ================= 02 & 03 PASTEL CARDS ================= */
 .cards-grid-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -776,7 +769,6 @@ button {
   box-shadow: 0 6px 16px rgba(31, 24, 45, 0.08);
 }
 
-/* ================= 04 / TES MINAT & BAKAT BANNER ================= */
 .tes-banner-section {
   padding: 40px 0 32px;
 }
@@ -842,7 +834,6 @@ button {
   color: rgba(255, 255, 255, 0.82);
 }
 
-/* ================= FINAL CTA ================= */
 .bottom-cta-section {
   padding: 64px 0 76px;
 }
@@ -866,7 +857,6 @@ button {
   color: var(--text-muted);
 }
 
-/* ================= FOOTER ================= */
 .site-footer {
   border-top: 1px solid #f0eef5;
   padding: 26px 0;
@@ -885,150 +875,6 @@ button {
   color: var(--text-muted);
 }
 
-/* ================= MODAL ================= */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background-color: rgba(23, 17, 36, 0.48);
-  backdrop-filter: blur(4px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal-backdrop[hidden] {
-  display: none;
-}
-
-.modal-dialog {
-  width: 100%;
-  max-width: 560px;
-  background-color: #ffffff;
-  border-radius: 22px;
-  box-shadow: var(--shadow-modal);
-  overflow: hidden;
-  animation: modalEnter 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-@keyframes modalEnter {
-  from {
-    opacity: 0;
-    transform: translateY(12px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.modal-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 22px 24px 16px;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.modal-title-group h3 {
-  margin: 4px 0 0;
-  font-size: 20px;
-  font-weight: 800;
-  color: var(--text-heading);
-}
-
-.modal-badge {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--purple-primary);
-  background-color: var(--purple-soft);
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-}
-
-.modal-close-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  border: 1px solid var(--border-light);
-  background: #ffffff;
-  color: var(--text-body);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.modal-close-btn:hover {
-  background-color: #f5f4f8;
-  color: var(--text-heading);
-}
-
-.modal-body {
-  padding: 20px 24px;
-  font-size: 14px;
-  color: var(--text-body);
-}
-
-.modal-body p {
-  margin: 0 0 14px;
-}
-
-.modal-info-box {
-  background-color: #f8f6ff;
-  border: 1px solid #e9e2fb;
-  border-radius: 12px;
-  padding: 14px 16px;
-  margin-bottom: 14px;
-}
-
-.modal-info-box strong {
-  display: block;
-  font-size: 12.5px;
-  color: var(--text-heading);
-  margin-bottom: 6px;
-}
-
-.modal-bullets {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 13.5px;
-  color: var(--text-body);
-}
-
-.modal-bullets li + li {
-  margin-top: 4px;
-}
-
-.modal-meta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 12px;
-}
-
-.modal-meta-chip {
-  font-size: 12px;
-  font-weight: 600;
-  background-color: var(--bg-pill-nav);
-  color: var(--text-heading);
-  padding: 6px 12px;
-  border-radius: 8px;
-}
-
-.modal-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 10px;
-  padding: 16px 24px 22px;
-  border-top: 1px solid var(--border-light);
-}
-
-/* ================= RESPONSIVE ================= */
 @media (max-width: 1080px) {
   .hero-banner {
     grid-template-columns: 1fr;

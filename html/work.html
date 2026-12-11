@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../css/components.css" />
 </head>
 <body>
-  <!-- ================= NAVBAR INTERNAL ================= -->
+
   <header class="app-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
@@ -74,7 +74,7 @@
   </header>
 
   <main>
-    <!-- ================= PAGE HEADER & SEARCH ================= -->
+
     <section class="page-hero">
       <div class="container">
         <h1>Jelajahi Dunia Karier</h1>
@@ -116,7 +116,6 @@
       </div>
     </section>
 
-    <!-- ================= KARIER YANG MUNGKIN COCOK UNTUKMU ================= -->
     <section class="work-section" id="recommendedSection">
       <div class="container">
         <div class="section-heading">
@@ -128,7 +127,6 @@
       </div>
     </section>
 
-    <!-- ================= PEKERJAAN YANG SEDANG BERKEMBANG ================= -->
     <section class="work-section" id="emergingSection">
       <div class="container">
         <div class="section-heading">
@@ -139,7 +137,6 @@
       </div>
     </section>
 
-    <!-- ================= PERUSAHAAN YANG MEMBUKA PELUANG ================= -->
     <section class="work-section" id="companiesSection">
       <div class="container">
         <div class="section-heading">
@@ -151,7 +148,6 @@
       </div>
     </section>
 
-    <!-- ================= SEMUA PROFESI & DATABASE KARIER ================= -->
     <section class="work-section work-database-section" id="databaseSection">
       <div class="container">
         <div class="database-header-row">
@@ -171,9 +167,8 @@
 
         <div class="database-grid-4" id="databaseGrid"></div>
 
-        <!-- Empty / Error State (ArahMasa/ErrorState.png) -->
-        <div class="am-error-card" id="workEmptyState" hidden>
-          <span class="am-error-card-icon" aria-hidden="true">
+        <div class="sd-error-card" id="workEmptyState" hidden>
+          <span class="sd-error-card-icon" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
               <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" />
               <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
@@ -181,10 +176,9 @@
           </span>
           <h4>Profesi belum bisa ditampilkan</h4>
           <p>Tidak ada profesi yang cocok dengan kata kunci atau filter yang kamu pilih. Coba ubah pencarianmu.</p>
-          <button type="button" class="am-btn-outline" id="emptyResetBtn">Coba Lagi</button>
+          <button type="button" class="sd-btn-outline" id="emptyResetBtn">Coba Lagi</button>
         </div>
 
-        <!-- Pagination Row -->
         <div class="pagination-row" id="paginationRow">
           <span class="pagination-info" id="paginationInfo">Menampilkan 8 dari 16 profesi terdaftar (Halaman 1 dari 2)</span>
           <div class="pagination-controls" id="paginationControls"></div>
@@ -193,7 +187,6 @@
     </section>
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer class="app-footer">
     <div class="container footer-inner">
       <a href="dashboard.html" class="brand-logo">
@@ -208,36 +201,6 @@
       <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
     </div>
   </footer>
-
-  <!-- ================= DETAIL MODAL ================= -->
-  <div class="modal-backdrop" id="workModal" hidden aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="workModalTitle">
-      <div class="modal-header">
-        <div class="modal-header-main">
-          <span class="modal-icon-orange" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <rect x="3" y="7" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8" />
-              <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="currentColor" stroke-width="1.8" />
-            </svg>
-          </span>
-          <div>
-            <span class="modal-badge" id="workModalBadge">Detail Karier</span>
-            <h3 id="workModalTitle">Nama Profesi</h3>
-          </div>
-        </div>
-        <button type="button" class="modal-close-btn" id="workModalClose" aria-label="Tutup modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="workModalBody"></div>
-      <div class="modal-footer">
-        <button type="button" class="btn-outline-sm" id="workModalDismiss">Tutup</button>
-        <a href="karier.html" class="btn-primary-sm" id="workModalCta">Lihat Jurusan Terkait</a>
-      </div>
-    </div>
-  </div>
 
   <script src="../js/components.js"></script>
   <script src="../js/work.js"></script>

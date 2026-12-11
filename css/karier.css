@@ -66,7 +66,6 @@ img {
   padding-inline: clamp(20px, 3vw, 48px);
 }
 
-/* ================= INTERNAL APP HEADER ================= */
 .app-header {
   position: sticky;
   top: 0;
@@ -282,7 +281,6 @@ img {
   color: var(--purple-primary);
 }
 
-/* ================= PAGE HERO & SEARCH ================= */
 .page-hero {
   padding: 36px 0 22px;
 }
@@ -394,7 +392,6 @@ img {
   color: #ffffff;
 }
 
-/* ================= SECTIONS ================= */
 .karier-section {
   padding: 24px 0 20px;
 }
@@ -448,7 +445,6 @@ img {
   text-decoration: underline;
 }
 
-/* ================= RECOMMENDED 3-COL MAJOR CARDS ================= */
 .recommended-grid-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -587,7 +583,6 @@ img {
   box-shadow: 0 6px 14px rgba(31, 24, 45, 0.08);
 }
 
-/* ================= POPULAR 4-COL CARDS ================= */
 .popular-grid-4 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -675,7 +670,6 @@ img {
   color: var(--text-heading);
 }
 
-/* ================= UNIVERSITIES 3-COL ================= */
 .universities-section {
   padding-bottom: 54px;
 }
@@ -765,7 +759,6 @@ img {
   color: var(--purple-primary);
 }
 
-/* ================= EMPTY STATE & MODAL ================= */
 .empty-state {
   text-align: center;
   padding: 40px 20px;
@@ -834,116 +827,6 @@ img {
   margin: 0;
   font-size: 12.5px;
   color: var(--text-muted);
-}
-
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background-color: rgba(23, 17, 36, 0.48);
-  backdrop-filter: blur(4px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal-backdrop[hidden] {
-  display: none;
-}
-
-.modal-dialog {
-  width: 100%;
-  max-width: 550px;
-  background-color: #ffffff;
-  border-radius: 22px;
-  box-shadow: 0 24px 64px rgba(31, 24, 45, 0.2);
-  overflow: hidden;
-}
-
-.modal-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 20px 24px 16px;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.modal-badge {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--purple-primary);
-  background-color: var(--purple-soft);
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
-.modal-header h3 {
-  margin: 6px 0 0;
-  font-size: 19px;
-  font-weight: 800;
-  color: var(--text-heading);
-}
-
-.modal-close-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  border: 1px solid var(--border-light);
-  background: #ffffff;
-  color: var(--text-body);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-body {
-  padding: 20px 24px;
-  font-size: 13.5px;
-  color: var(--text-body);
-}
-
-.modal-body p {
-  margin: 0 0 12px;
-}
-
-.modal-box {
-  background-color: #faf7ff;
-  border: 1px solid #ece3fc;
-  border-radius: 12px;
-  padding: 14px 16px;
-  margin-bottom: 12px;
-}
-
-.modal-box ul {
-  margin: 6px 0 0;
-  padding-left: 18px;
-}
-
-.modal-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.modal-chip {
-  font-size: 12px;
-  font-weight: 600;
-  background-color: var(--bg-nav-pill);
-  color: var(--text-heading);
-  padding: 6px 11px;
-  border-radius: 8px;
-}
-
-.modal-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 10px;
-  padding: 16px 24px 20px;
-  border-top: 1px solid var(--border-light);
 }
 
 @media (max-width: 1024px) {

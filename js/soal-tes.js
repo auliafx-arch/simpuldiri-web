@@ -1,7 +1,6 @@
 (function () {
   'use strict';
 
-  // User profile sync
   let activeUser = { name: 'Arlov Pratama', email: 'arlov.pratama@simpuldiri.id' };
   try {
     const saved = JSON.parse(localStorage.getItem('simpuldiri_user') || 'null');
@@ -54,7 +53,6 @@
     });
   }
 
-  // 10 Interactive RIASEC Questions
   const QUESTIONS = [
     {
       module: 'MODUL 01',
@@ -241,18 +239,8 @@
   const tipsCard = document.getElementById('tipsCard');
   const resultSummarySection = document.getElementById('resultSummarySection');
 
-  const confirmModal = document.getElementById('confirmModal');
-  const confirmModalTitle = document.getElementById('confirmModalTitle');
-  const confirmModalDesc = document.getElementById('confirmModalDesc');
-  const confirmModalNote = document.getElementById('confirmModalNote');
-  const confirmSecondaryBtn = document.getElementById('confirmSecondaryBtn');
-  const confirmPrimaryBtn = document.getElementById('confirmPrimaryBtn');
-  const confirmPrimaryLabel = document.getElementById('confirmPrimaryLabel');
-  const confirmModalClose = document.getElementById('confirmModalClose');
   const saveExitBtn = document.getElementById('saveExitBtn');
   const retakeTestBtn = document.getElementById('retakeTestBtn');
-
-  let modalMode = 'finish';
 
   function pad2(num) {
     return num < 10 ? '0' + num : String(num);
@@ -366,50 +354,47 @@
   }
 
   function openConfirmModal(mode) {
-    modalMode = mode;
-    if (!confirmModal) return;
-
+    if (!window.SimpulDiriModal) return;
     const answeredCount = answers.filter(function (a) {
       return a !== null;
     }).length;
 
     if (mode === 'exit') {
-      confirmModalTitle.textContent = 'Keluar dari assessment?';
-      confirmModalDesc.textContent =
-        answeredCount +
-        ' dari ' +
-        QUESTIONS.length +
-        ' jawabanmu sudah tersimpan otomatis. Kamu bisa kembali melanjutkan asesmen dari Dashboard kapan saja.';
-      confirmModalNote.textContent = 'Kalau memilih Lanjutkan Mengisi, kamu tetap di pertanyaan terakhir.';
-      confirmSecondaryBtn.textContent = 'Lanjutkan Mengisi';
-      confirmPrimaryLabel.textContent = 'Simpan & Keluar';
+      window.SimpulDiriModal.openConfirmModal({
+        title: 'Keluar dari assessment?',
+        desc:
+          answeredCount +
+          ' dari ' +
+          QUESTIONS.length +
+          ' jawabanmu sudah tersimpan otomatis. Kamu bisa kembali melanjutkan asesmen dari Dashboard kapan saja.',
+        note: 'Kalau memilih Lanjutkan Mengisi, kamu tetap di pertanyaan terakhir.',
+        secondaryText: 'Lanjutkan Mengisi',
+        primaryText: 'Simpan & Keluar',
+        onPrimary: function () {
+          window.location.href = 'dashboard.html';
+        }
+      });
     } else {
-      confirmModalTitle.textContent = 'Selesaikan assessment?';
-      confirmModalDesc.textContent =
-        answeredCount === QUESTIONS.length
-          ? 'Semua ' +
-            QUESTIONS.length +
-            ' jawaban sudah tercatat. Kamu masih bisa memeriksanya lagi sebelum melihat rangkuman hasil asesmenmu.'
-          : 'Baru ' +
-            answeredCount +
-            ' dari ' +
-            QUESTIONS.length +
-            ' soal yang terisi. Kamu bisa memeriksanya lagi atau langsung melihat rangkuman hasil saat ini.';
-      confirmModalNote.textContent = 'Nggak ada jawaban benar atau salah. Pilih yang paling sesuai dengan dirimu saat ini.';
-      confirmSecondaryBtn.textContent = 'Periksa Lagi';
-      confirmPrimaryLabel.textContent = 'Ya, Selesaikan';
+      window.SimpulDiriModal.openConfirmModal({
+        title: 'Selesaikan assessment?',
+        desc:
+          answeredCount === QUESTIONS.length
+            ? 'Semua ' +
+              QUESTIONS.length +
+              ' jawaban sudah tercatat. Kamu masih bisa memeriksanya lagi sebelum melihat rangkuman hasil asesmenmu.'
+            : 'Baru ' +
+              answeredCount +
+              ' dari ' +
+              QUESTIONS.length +
+              ' soal yang terisi. Kamu bisa memeriksanya lagi atau langsung melihat rangkuman hasil saat ini.',
+        note: 'Nggak ada jawaban benar atau salah. Pilih yang paling sesuai dengan dirimu saat ini.',
+        secondaryText: 'Periksa Lagi',
+        primaryText: 'Ya, Selesaikan',
+        onPrimary: function () {
+          computeAndShowResults();
+        }
+      });
     }
-
-    confirmModal.removeAttribute('hidden');
-    confirmModal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeConfirmModal() {
-    if (!confirmModal) return;
-    confirmModal.setAttribute('hidden', '');
-    confirmModal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
   }
 
   function computeAndShowResults() {
@@ -478,7 +463,6 @@
     if (resultSummarySection) resultSummarySection.removeAttribute('hidden');
   }
 
-  // Event Listeners
   if (optionsList) {
     optionsList.addEventListener('click', function (e) {
       const btn = e.target.closest('[data-option-idx]');
@@ -523,20 +507,6 @@
     });
   }
 
-  if (confirmSecondaryBtn) confirmSecondaryBtn.addEventListener('click', closeConfirmModal);
-  if (confirmModalClose) confirmModalClose.addEventListener('click', closeConfirmModal);
-
-  if (confirmPrimaryBtn) {
-    confirmPrimaryBtn.addEventListener('click', function () {
-      closeConfirmModal();
-      if (modalMode === 'exit') {
-        window.location.href = 'dashboard.html';
-      } else {
-        computeAndShowResults();
-      }
-    });
-  }
-
   const emptyResumeTestBtn = document.getElementById('emptyResumeTestBtn');
   if (emptyResumeTestBtn) {
     emptyResumeTestBtn.addEventListener('click', function () {
@@ -567,12 +537,6 @@
     openProfileBtn.addEventListener('click', function () {
       if (userDropdown) userDropdown.setAttribute('hidden', '');
       openConfirmModal('exit');
-    });
-  }
-
-  if (confirmModal) {
-    confirmModal.addEventListener('click', function (e) {
-      if (e.target === confirmModal) closeConfirmModal();
     });
   }
 

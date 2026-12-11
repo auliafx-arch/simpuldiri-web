@@ -67,7 +67,6 @@ img {
   padding-inline: clamp(20px, 3vw, 48px);
 }
 
-/* ================= INTERNAL APP HEADER ================= */
 .app-header {
   position: sticky;
   top: 0;
@@ -299,7 +298,6 @@ img {
   color: var(--purple-primary);
 }
 
-/* ================= HERO BANNER ================= */
 .dashboard-hero-section {
   padding: 24px 0 18px;
 }
@@ -367,7 +365,6 @@ img {
   object-fit: cover;
 }
 
-/* ================= RECENT RESULT BANNER ================= */
 .recent-result-section {
   padding: 6px 0 10px;
 }
@@ -424,7 +421,6 @@ img {
   gap: 10px;
 }
 
-/* ================= SECTIONS ================= */
 .dashboard-section {
   padding: 34px 0 18px;
 }
@@ -475,7 +471,6 @@ img {
   white-space: nowrap;
 }
 
-/* ================= OPPORTUNITIES 4-COL GRID ================= */
 .opportunities-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -573,7 +568,6 @@ img {
   gap: 9px;
 }
 
-/* ================= STEPS 3-COL GRID ================= */
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -668,7 +662,6 @@ img {
   text-decoration: underline;
 }
 
-/* ================= 2-COL PATHWAY CARDS ================= */
 .pathway-section {
   padding: 30px 0 56px;
 }
@@ -770,7 +763,6 @@ img {
   background-color: #f8f7fc;
 }
 
-/* ================= FOOTER ================= */
 .app-footer {
   border-top: 1px solid #f0eef5;
   padding: 24px 0;
@@ -789,107 +781,6 @@ img {
   color: var(--text-muted);
 }
 
-/* ================= MODAL ================= */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background-color: rgba(23, 17, 36, 0.48);
-  backdrop-filter: blur(4px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.modal-backdrop[hidden] {
-  display: none;
-}
-
-.modal-dialog {
-  width: 100%;
-  max-width: 520px;
-  background-color: #ffffff;
-  border-radius: 22px;
-  box-shadow: 0 24px 64px rgba(31, 24, 45, 0.2);
-  overflow: hidden;
-}
-
-.modal-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 20px 24px 16px;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.modal-badge {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--purple-primary);
-  background-color: var(--purple-soft);
-  padding: 4px 10px;
-  border-radius: 999px;
-}
-
-.modal-header h3 {
-  margin: 6px 0 0;
-  font-size: 19px;
-  font-weight: 800;
-  color: var(--text-heading);
-}
-
-.modal-close-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  border: 1px solid var(--border-light);
-  background: #ffffff;
-  color: var(--text-body);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-body {
-  padding: 20px 24px;
-  font-size: 13.5px;
-  color: var(--text-body);
-}
-
-.modal-body p {
-  margin: 0 0 12px;
-}
-
-.modal-list {
-  margin: 0;
-  padding-left: 18px;
-}
-
-.modal-list li + li {
-  margin-top: 5px;
-}
-
-.modal-info-box {
-  background-color: #faf7ff;
-  border: 1px solid #ece3fc;
-  border-radius: 12px;
-  padding: 14px 16px;
-  margin-top: 12px;
-}
-
-.modal-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 10px;
-  padding: 16px 24px 20px;
-  border-top: 1px solid var(--border-light);
-}
-
-/* ================= RESPONSIVE ================= */
 @media (max-width: 1024px) {
   .opportunities-grid {
     grid-template-columns: repeat(2, 1fr);

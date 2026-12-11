@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../css/components.css" />
 </head>
 <body>
-  <!-- ================= NAVBAR PUBLIK ================= -->
+
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID Beranda">
@@ -51,7 +51,6 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <div class="container mobile-drawer-inner">
         <a href="login.html" class="mobile-nav-link">Dashboard</a>
@@ -67,7 +66,7 @@
   </header>
 
   <main>
-    <!-- ================= HERO SECTION ================= -->
+
     <section class="hero-section">
       <div class="container">
         <div class="hero-banner">
@@ -105,7 +104,6 @@
       </div>
     </section>
 
-    <!-- ================= QUICK STEP STRIP ================= -->
     <section class="quick-strip-section" aria-label="Ringkasan Fitur Utama">
       <div class="container">
         <div class="quick-strip-grid">
@@ -141,7 +139,6 @@
       </div>
     </section>
 
-    <!-- ================= 01 / DASHBOARD ================= -->
     <section class="feature-section" id="section-dashboard">
       <div class="container">
         <div class="section-header">
@@ -231,7 +228,6 @@
       </div>
     </section>
 
-    <!-- ================= 02 / KARIER & PILIHAN STUDI ================= -->
     <section class="feature-section" id="section-karier">
       <div class="container">
         <div class="section-header">
@@ -251,7 +247,7 @@
         </div>
 
         <div class="cards-grid-3">
-          <!-- Card 1: Informatika -->
+
           <article class="major-card major-card-blue" data-modal-id="major-informatika">
             <div class="card-media">
               <img src="../assets/karier-informatika.png" alt="Mahasiswa Informatika dan Ilmu Komputer" />
@@ -279,7 +275,6 @@
             </button>
           </article>
 
-          <!-- Card 2: DKV -->
           <article class="major-card major-card-pink" data-modal-id="major-dkv">
             <div class="card-media">
               <img src="../assets/karier-dkv.png" alt="Mahasiswa Desain Komunikasi Visual" />
@@ -307,7 +302,6 @@
             </button>
           </article>
 
-          <!-- Card 3: Sistem Informasi -->
           <article class="major-card major-card-green" data-modal-id="major-si">
             <div class="card-media">
               <img src="../assets/karier-sistem-informasi.png" alt="Mahasiswa Sistem Informasi" />
@@ -338,7 +332,6 @@
       </div>
     </section>
 
-    <!-- ================= 03 / WORK ================= -->
     <section class="feature-section" id="section-work">
       <div class="container">
         <div class="section-header">
@@ -358,7 +351,7 @@
         </div>
 
         <div class="cards-grid-3">
-          <!-- Work 1: UX/UI Designer -->
+
           <article class="work-card major-card-pink" data-modal-id="work-uxui">
             <div class="card-media">
               <img src="../assets/work-uxui.png" alt="Profesi UX/UI Designer" />
@@ -382,7 +375,6 @@
             </button>
           </article>
 
-          <!-- Work 2: Data Analyst -->
           <article class="work-card major-card-blue" data-modal-id="work-data">
             <div class="card-media">
               <img src="../assets/work-data-analyst.png" alt="Profesi Data Analyst" />
@@ -406,7 +398,6 @@
             </button>
           </article>
 
-          <!-- Work 3: Product Manager -->
           <article class="work-card major-card-green" data-modal-id="work-pm">
             <div class="card-media">
               <img src="../assets/work-product-manager.png" alt="Profesi Product Manager" />
@@ -434,7 +425,6 @@
       </div>
     </section>
 
-    <!-- ================= 04 / TES MINAT & BAKAT ================= -->
     <section class="tes-banner-section" id="section-tes">
       <div class="container">
         <div class="tes-banner">
@@ -468,7 +458,6 @@
       </div>
     </section>
 
-    <!-- ================= FINAL REGISTER CTA ================= -->
     <section class="bottom-cta-section">
       <div class="container bottom-cta-inner">
         <h2>Mulai langkahmu, temukan arah masa depan.</h2>
@@ -483,7 +472,6 @@
     </section>
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <a href="index.html" class="brand-logo">
@@ -498,41 +486,6 @@
       <p class="footer-tagline">Kenali diri. Temukan arah masa depan.</p>
     </div>
   </footer>
-
-  <!-- ================= DETAIL MODAL ================= -->
-  <div class="modal-backdrop" id="detailModal" hidden aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-header">
-        <div class="modal-header-main">
-          <span class="modal-icon-orange" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
-              <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </span>
-          <div class="modal-title-group">
-            <span class="modal-badge" id="modalBadge">Preview</span>
-            <h3 id="modalTitle">Detail Informasi</h3>
-          </div>
-        </div>
-        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="modalBody"></div>
-      <div class="modal-footer">
-        <button type="button" class="btn-outline-sm" id="modalDismissBtn">Tutup</button>
-        <a href="#" class="btn-primary-sm" id="modalActionLink">
-          <span id="modalActionLabel">Lihat Selengkapnya</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <script src="../js/components.js"></script>
   <script src="../js/index.js"></script>

@@ -16,7 +16,6 @@
   const registerAlert = document.getElementById('registerAlert');
   const googleRegisterBtn = document.getElementById('googleRegisterBtn');
 
-  // Toggle visibility for both password inputs
   document.querySelectorAll('[data-toggle-target]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       const targetId = btn.getAttribute('data-toggle-target');
@@ -87,7 +86,7 @@
         })
       );
     } catch (e) {
-      // Ignore storage errors
+
     }
     window.location.href = 'dashboard.html';
   }

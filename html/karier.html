@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="../css/components.css" />
 </head>
 <body>
-  <!-- ================= NAVBAR INTERNAL ================= -->
+
   <header class="app-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Simpul Diri ID">
@@ -74,7 +74,7 @@
   </header>
 
   <main>
-    <!-- ================= PAGE HERO & SEARCH ================= -->
+
     <section class="page-hero">
       <div class="container">
         <h1>Temukan Jurusan yang Sesuai dengan Potensimu</h1>
@@ -116,7 +116,6 @@
       </div>
     </section>
 
-    <!-- ================= JURUSAN REKOMENDASI ================= -->
     <section class="karier-section" id="recommendedMajorsSection">
       <div class="container">
         <div class="section-top-row">
@@ -133,7 +132,6 @@
       </div>
     </section>
 
-    <!-- ================= JURUSAN TERPOPULER ================= -->
     <section class="karier-section" id="popularMajorsSection">
       <div class="container">
         <div class="section-top-row">
@@ -151,9 +149,8 @@
 
         <div class="popular-grid-4" id="popularMajorsGrid"></div>
 
-        <!-- Empty / Error State (ArahMasa/ErrorState.png) -->
-        <div class="am-error-card" id="majorEmptyState" hidden>
-          <span class="am-error-card-icon" aria-hidden="true">
+        <div class="sd-error-card" id="majorEmptyState" hidden>
+          <span class="sd-error-card-icon" aria-hidden="true">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
               <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" />
               <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
@@ -161,12 +158,11 @@
           </span>
           <h4>Jurusan belum bisa ditampilkan</h4>
           <p>Tidak ada program studi yang cocok dengan pencarianmu. Coba atur ulang filter untuk melihat semua jurusan.</p>
-          <button type="button" class="am-btn-outline" id="majorEmptyResetBtn">Coba Lagi</button>
+          <button type="button" class="sd-btn-outline" id="majorEmptyResetBtn">Coba Lagi</button>
         </div>
       </div>
     </section>
 
-    <!-- ================= UNIVERSITAS PILIHAN ================= -->
     <section class="karier-section universities-section" id="universitiesSection">
       <div class="container">
         <div class="section-top-row">
@@ -181,7 +177,6 @@
     </section>
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer class="app-footer">
     <div class="container footer-inner">
       <a href="dashboard.html" class="brand-logo">
@@ -196,36 +191,6 @@
       <p class="footer-tagline">Kenali diri. Rencanakan masa depan.</p>
     </div>
   </footer>
-
-  <!-- ================= MODAL ================= -->
-  <div class="modal-backdrop" id="majorModal" hidden aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="majorModalTitle">
-      <div class="modal-header">
-        <div class="modal-header-main">
-          <span class="modal-icon-orange" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path d="M12 4 3 8.5 12 13l9-4.5L12 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-              <path d="M6 10.5v5.5c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-            </svg>
-          </span>
-          <div>
-            <span class="modal-badge" id="majorModalBadge">Program Studi</span>
-            <h3 id="majorModalTitle">Nama Jurusan</h3>
-          </div>
-        </div>
-        <button type="button" class="modal-close-btn" id="majorModalClose" aria-label="Tutup modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="majorModalBody"></div>
-      <div class="modal-footer">
-        <button type="button" class="btn-outline-sm" id="majorModalDismiss">Tutup</button>
-        <a href="work.html" class="btn-primary-sm" id="majorModalCta">Lihat Prospek Karier</a>
-      </div>
-    </div>
-  </div>
 
   <script src="../js/components.js"></script>
   <script src="../js/karier.js"></script>
