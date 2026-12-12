@@ -164,7 +164,7 @@
       category: 'Kesehatan',
       keketatan: 'Keketatan 1:26',
       pastel: 'pastel-blue',
-      image: '../assets/karier-biomedis.png',
+      image: '../assets/karier-biomedis.jpg',
       desc: 'Pengembangan sistem instrumentasi robotik bedah, pemrosesan citra medis AI, dan teknologi rekayasa...',
       fullDesc: 'Memadukan ilmu teknik dan kedokteran untuk mengembangkan instrumentasi medis, robotik bedah, pemrosesan citra medis berbasis AI, serta biomaterial.',
       opportunity: 'Biomedical Engineer',
